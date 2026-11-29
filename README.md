@@ -11,8 +11,6 @@ Capacitación para equipos de manufactura y operaciones. El punto de partida es 
 
 Las propuestas se ajustan al tipo de operación, al grupo y a la evidencia de aprendizaje que necesita la empresa. Aquí se incorporarán fichas públicas conforme se preparen. No se publicarán cotizaciones ni documentos de clientes.
 
-[Volver al catálogo público](https://github.com/abcmexico/recursos)
-
 ## Contacto
 
 - **Correo:** [eflores@ernesto-mc-flores.com](mailto:eflores@ernesto-mc-flores.com)
