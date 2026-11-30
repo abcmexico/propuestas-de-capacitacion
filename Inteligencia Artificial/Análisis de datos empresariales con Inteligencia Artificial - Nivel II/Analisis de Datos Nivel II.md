@@ -1,11 +1,9 @@
 # PROPUESTA DE CAPACITACIÓN: NIVEL II — ANALÍTICA APLICADA, DECISIONES Y AUTOMATIZACIÓN CON INTELIGENCIA ARTIFICIAL
 
-Estado: **Borrador para revisión**  
 Cliente/proyecto: Por acordar  
 Organización objetivo: Organizaciones con procesos recurrentes de análisis, seguimiento y toma de decisiones que necesitan convertir datos en recomendaciones y automatizaciones controladas.  
 Ubicación: Modalidad presencial o virtual síncrona, por acordar  
 Fecha: Sujeta a coordinación  
-Vigencia: Por acordar  
 Elaborado por: Ernesto Flores García  
 Versión: 0.1
 
@@ -46,10 +44,10 @@ La organización cuenta con capacidades iniciales de análisis, pero necesita co
 | Riesgo de continuidad | Las automatizaciones o integraciones pueden avanzar sin permisos mínimos, pruebas o supervisión suficiente. | Aumentan los riesgos de errores, uso inadecuado de datos y decisiones difíciles de auditar. | Diseñar skills, pruebas, controles, bitácoras y revisión humana. |
 | Oportunidad de intervención | Un caso autorizado y un entorno funcional permiten practicar sobre una decisión o análisis recurrente. | La organización puede convertir aprendizaje en una primera capacidad aplicable y medible. | Integrar análisis, insight, recomendación, comunicación y transferencia al puesto. |
 
-| Elemento | Información confirmada / pendiente |
+| Elemento | Información confirmada / A acordar |
 |---|---|
 | Problema u oportunidad | Confirmada: convertir análisis confiables en decisiones y procedimientos reutilizables. |
-| Área o proceso | Pendiente de definir por la organización. |
+| Área o proceso | A acordar por definir por la organización. |
 | Organización objetivo | Recomendada: organizaciones con procesos recurrentes de análisis y decisión. |
 | Público objetivo | Analistas, responsables de procesos, líderes de área y profesionales de transformación, datos o tecnología con fundamentos de datos y necesidad de aplicar análisis en su trabajo. |
 | Experiencia previa | Confirmada: capacidades fundamentales o acreditación mediante diagnóstico. |
@@ -64,15 +62,12 @@ La organización cuenta con capacidades iniciales de análisis, pero necesita co
 | Curso | Nivel II — Analítica Aplicada, Decisiones y Automatización con Inteligencia Artificial |
 | Modalidad | Presencial o virtual síncrona, por acordar |
 | Duración programada | 28 horas |
-| Jornada | 7 sesiones de 4 horas |
-| Recesos | 20 minutos por sesión, 2 h 20 min en total; incluidos dentro de las sesiones programadas |
-| Tiempo disponible para formación, discusión y evaluación | 25 h 40 min |
+| Jornada | 7 sesiones de 4 horas o a acordar |
 | Número de módulos | 4 módulos del Nivel II; módulos 6 a 9 del diplomado |
 | Público objetivo | Analistas, responsables de procesos, líderes de área y profesionales de transformación, datos o tecnología que necesitan convertir análisis en decisiones y procedimientos reutilizables |
 | Cupo | Sujeto a confirmación |
 | Sede/plataforma | Por acordar |
 | Instructor | Ernesto Flores García |
-| Responsable comercial/logístico | Laureate-UVM |
 | Entregables | Informe reproducible, resumen ejecutivo, presentación, plan de acción, skill documentada y probada, bitácora de IA |
 
 # 4. Objetivos y Competencias
@@ -108,7 +103,6 @@ Cada módulo tiene una duración definida y la progresión lleva de fundamentos 
 | Integración | 9 | Proyecto, comunicación y evaluación | Integra problema, datos, análisis, recomendación y defensa | Proyecto, auditoría, informe y presentación | Informe, resumen, presentación, plan y bitácora | 8 h |
 | **Total** |  |  |  |  |  | **28 h programadas** |
 
-Las 28 horas incluyen 2 h 20 min de recesos; el tiempo disponible para formación, discusión y evaluación es de 25 h 40 min. El trabajo independiente es adicional.
 
 ## Progresión del programa
 
@@ -160,14 +154,14 @@ La capacitación no demuestra por sí misma aprobación organizacional, implemen
 
 # 9. Impacto esperado
 
-| Impacto | Cambio observable | Evidencia | Indicador sugerido | Pendiente |
+| Impacto | Cambio observable | Evidencia | Indicador sugerido | A acordar |
 |---|---|---|---|---|
 | Decisiones con evidencia | La recomendación explicita método, incertidumbre, límites y alternativas | Informe y defensa | Proporción de análisis con supuestos y límites documentados | Línea base y responsable del área |
 | Priorización accionable | Los hallazgos se traducen en responsables, plazos y métricas | Matriz y plan | Porcentaje de recomendaciones con responsable e indicador | Línea base y horizonte |
 | Reutilización analítica | Una solicitud recurrente cuenta con instrucciones, pruebas y controles | Skill y bitácora | Número de ejecuciones verificadas de la skill | Caso y frecuencia |
 | Automatización responsable | La integración se limita a datos autorizados y permisos mínimos | Demostración MCP y auditoría | Controles de acceso y validaciones ejecutadas | Responsable de datos |
 
-La línea base, metas y responsables de validación son pendientes de la organización; no se inventan resultados empresariales.
+La línea base, metas y responsables de validación son A acordar por la organización; no se inventan resultados empresariales.
 
 # 10. Materiales y Recursos
 
@@ -192,9 +186,9 @@ Computadora compatible, R, RStudio, Quarto y Julia; permisos para instalar paque
 | Requerimiento | Responsable | Especificación | Estado |
 |---|---|---|---|
 | Entorno técnico funcional | Cliente | R, RStudio, Quarto, Julia, Codex y acceso requerido | Recomendado |
-| Datos de práctica | Cliente | Sintéticos o autorizados; sin credenciales ni datos personales expuestos | Pendiente |
-| Caso o decisión de aplicación | Cliente/participantes | Solicitud recurrente o conjunto de datos validado | Pendiente |
-| Modalidad, sede, plataforma, fechas, horarios y cupo | Cliente/Laureate-UVM | Coordinación logística | Pendiente |
+| Datos de práctica | Cliente | Sintéticos o autorizados; sin credenciales ni datos personales expuestos | A acordar |
+| Caso o decisión de aplicación | Cliente/participantes | Solicitud recurrente o conjunto de datos validado | A acordar |
+| Modalidad, sede, plataforma, fechas, horarios y cupo | Cliente / coordinación por acordar | Coordinación logística | A acordar |
 
 # 12. Alcance, Exclusiones y Condiciones
 
@@ -214,22 +208,22 @@ La calidad depende de datos, supuestos, calibración y autorizaciones. Las decis
 
 | Parte | Responsabilidades |
 |---|---|
-| Laureate-UVM | Relación comercial, coordinación y logística. |
+| Cliente / coordinación por acordar | Relación comercial, coordinación y logística. |
 | Ernesto Flores García | Contenido técnico, instrucción, demostraciones, evaluación y retroalimentación. |
 | Cliente | Información autorizada, participantes, entorno, coordinación y validación. |
 | Participantes | Asistencia, actividades, proyecto, defensa y aplicación responsable. |
 
-# 14. Supuestos, pendientes, límites y aprobaciones
+# 14. Supuestos, A acordar, límites y aprobaciones
 
 | Tipo | Registro | Responsable/instancia |
 |---|---|---|
 | Supuesto | El grupo cuenta con fundamentos del Nivel I o los acredita mediante diagnóstico. | Instructor |
-| Pendiente | Modalidad, fechas, horarios, sede/plataforma y número de participantes. | Cliente/Laureate-UVM |
-| Pendiente | Área, proceso, caso, datos autorizados, línea base y responsable del indicador. | Cliente |
+| A acordar | Modalidad, fechas, horarios, sede/plataforma y número de participantes. | Cliente / coordinación por acordar |
+| A acordar | Área, proceso, caso, datos autorizados, línea base y responsable del indicador. | Cliente |
 | Límite | La creación de una skill no implica despliegue productivo ni autonomía sin supervisión. | Cliente/instructor |
-| Aprobación requerida | Alcance, módulos, tiempos, entregables y presentación editable. | Cliente/Laureate-UVM |
+| Aprobación requerida | Alcance, módulos, tiempos, entregables y presentación editable. | Cliente / coordinación por acordar |
 
-La validación de los pendientes corresponde al cliente y a Laureate-UVM.
+La validación de los elementos por acordar corresponde al cliente y a Cliente / coordinación por acordar.
 
 # 15. Referencias y control de fuentes
 
@@ -240,32 +234,15 @@ La validación de los pendientes corresponde al cliente y a Laureate-UVM.
 
 # 16. Jornada y Cronograma
 
-| Jornada | Actividades | Duración programada | Descansos |
-|---|---|---:|---|
-| Sesiones 1–2 | Módulo 6: estadística aplicada, inferencia, comparación y simulación | 8 h | 20 min por sesión |
-| Sesión 3 | Módulo 7: insights, escenarios y recomendaciones | 4 h | 20 min |
-| Sesiones 4–5 | Módulo 8: skills, MCP, automatización, reportes y gobierno de IA | 8 h | 20 min por sesión |
-| Sesiones 6–7 | Módulo 9: proyecto integrador, comunicación y evaluación | 8 h | 20 min por sesión |
-| **Total** | 7 sesiones | **28 h programadas** | **2 h 20 min** |
+| Jornada | Actividades | Duración programada |
+|---|---|---:|
+| Sesiones 1–2 | Módulo 6: estadística aplicada, inferencia, comparación y simulación | 8 h |
+| Sesión 3 | Módulo 7: insights, escenarios y recomendaciones | 4 h |
+| Sesiones 4–5 | Módulo 8: skills, MCP, automatización, reportes y gobierno de IA | 8 h |
+| Sesiones 6–7 | Módulo 9: proyecto integrador, comunicación y evaluación | 8 h |
+| **Total** | 7 sesiones | **28 h programadas** |
 
 # 17. Revisión y aprobación
-
-## Mapa de presentación y contacto
-
-La presentación ejecutiva debe conservar el título, módulos, horas, resultados y condiciones descritos en esta propuesta.
-
-| Slide | Propósito | Fuente | Módulos/horas | Estado |
-|---:|---|---|---|---|
-| 1 | Portada y promesa | Propósito del curso | 28 h / 7 sesiones | Borrador |
-| 2 | Necesidad y árbol del problema | Secciones 1–2 | Nivel II | Borrador |
-| 3 | Objetivo y evidencias | Secciones 2 y 5 | Proyecto integrador | Borrador |
-| 4 | Arquitectura modular I | Módulos 6–7 | 12 h | Borrador |
-| 5 | Arquitectura modular II | Módulos 8–9 | 16 h | Borrador |
-| 6 | Impacto, evaluación y transferencia | Secciones 8–9 | 80% mínimo | Borrador |
-| 7 | Experto | Perfil del instructor | No aplica | Conservado |
-| 8 | Resumen de solución | Secciones 1, 5 y 7 | 28 h | Borrador |
-| 9 | Respaldo institucional | Información institucional | No aplica | Conservado |
-| 10 | Cierre y aprobación | Condiciones y siguientes pasos | Pendientes logísticos | Borrador |
 
 ## Decisión requerida del cliente
 
@@ -280,11 +257,8 @@ La presentación ejecutiva debe conservar el título, módulos, horas, resultado
 
 | Decisión | Evidencia | Estado |
 |---|---|---|
-| Alcance, módulos y duración | Confirmación escrita del cliente | Pendiente |
-| Modalidad, fechas y participantes | Confirmación logística | Pendiente |
-| Contenido de la propuesta | Aprobación de propuesta | Pendiente |
-| Presentación ejecutiva | Entrega aceptada | Pendiente |
+| Alcance, módulos y duración | Confirmación escrita del cliente | A acordar |
+| Modalidad, fechas y participantes | Confirmación logística | A acordar |
+| Contenido de la propuesta | Aprobación de propuesta | A acordar |
+| Presentación ejecutiva | Entrega aceptada | A acordar |
 
-## Cierre
-
-Estado final: **Borrador para revisión y aprobación del cliente.**
