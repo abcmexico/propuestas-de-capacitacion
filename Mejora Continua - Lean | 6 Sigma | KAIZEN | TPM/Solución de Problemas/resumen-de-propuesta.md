@@ -3,55 +3,66 @@
 | Campo | Información |
 | --- | --- |
 | Experto | Ernesto Flores García |
-| Horas y sesiones | 16 h efectivas |
-| Modalidad | Por coordinar |
-| Número de participantes | Sujeto a confirmación según la dinámica y las condiciones del curso |
+| Horas y sesiones | 16 horas efectivas, en dos jornadas de 8 horas o formato acordado |
+| Modalidad | Presencial, híbrida o remota síncrona, por validar |
+| Número de participantes | por validar |
 
-## De los síntomas a la solución — Solución estructurada de problemas
+## Solución estructurada de problemas
 
-Convierte acciones reactivas en causas verificadas, soluciones priorizadas y prevención de recurrencias.
+Las organizaciones pierden tiempo cuando atienden síntomas, abren acciones sin comprobar la causa o implementan soluciones sin verificar si evitaron la recurrencia. Se propone un curso-taller de 16 horas para que personal operativo, supervisores, mandos medios, gerentes y directores utilicen una ruta común para definir problemas, analizar causas, decidir alternativas, implementar acciones y comprobar resultados.
 
 ## Reto a cubrir
 
-Las organizaciones pierden tiempo cuando atienden síntomas, abren acciones sin comprobar causas o implementan soluciones sin verificar resultados.
+Área o proceso: Operaciones, calidad, mantenimiento, ingeniería, servicio o mejora continua. Público objetivo: Personal operativo, supervisores, mandos medios, gerentes y directores involucrados en decisiones de mejora. Problemas de partida: síntomas repetidos, acciones sin seguimiento, causas no verificadas y soluciones que no se estandarizan.
 
-Público objetivo: Personal operativo, supervisores, mandos medios, gerentes y responsables de calidad, mantenimiento, ingeniería, servicio o mejora continua.
+Público objetivo: Operación, supervisión, mandos medios, gerencia y dirección
 
 ## Propuesta de valor
 
-El curso conecta definición del problema, causa raíz, alternativas, plan de acción, verificación y estandarización en un caso real o autorizado.
+La organización contará con una forma común de pasar de un problema observable a una solución verificable, reduciendo decisiones basadas únicamente en intuición o urgencia. El curso combina definición precisa, análisis de causa raíz, evaluación de alternativas, plan de acción y verificación de efectividad.
 
-La organización debe aportar un caso, datos disponibles, procedimientos y participantes con conocimiento del proceso.
+Las personas participantes trabajan sobre un caso real o autorizado y producen evidencias que facilitan la conversación entre operación, calidad, mantenimiento, ingeniería y dirección: problema delimitado, datos, causas, alternativas, decisión, plan, verificación y estandarización.
+
+Para que el resultado sea útil, la organización participante debe aportar un problema autorizado, datos disponibles, participantes con conocimiento del proceso y tiempo para desarrollar el caso. AMEF/FMEA se aborda solo a nivel básico; MSA, estadística avanzada y AMEF avanzado quedan fuera de este curso.
 
 ## Temario
 
 | MÓDULO | QUÉ PODRÁ HACER EL PARTICIPANTE | HORAS |
 | --- | --- | ---: |
-| Definición y alcance | Delimitar problema y síntomas | 3.5 h |
-| Causa raíz y evidencia | Verificar causas | 4.5 h |
-| Alternativas y AMEF básico | Decidir y anticipar fallas | 4 h |
-| Implementación y control | Planear, medir y estandarizar | 4 h |
-| **TOTAL** |  | **16 h efectivas** |
+| 1. Fundamentos, mentalidad analítica, PDCA, DMAIC y 8D/A3 como marcos | Demuestra Diagnóstico y mapa del problema | 1.5 h |
+| 2. Definición del problema, 5W2H, alcance y síntoma vs. causa | Demuestra Declaración del problema | 2 h |
+| 3. Causa raíz: 5 Porqués, Ishikawa, Pareto y hojas de verificación | Demuestra Análisis de causas | 3 h |
+| 4. Datos y verificación de causa | Demuestra Matriz de evidencia y causa verificada | 1.5 h |
+| 5. Generación y evaluación de soluciones: brainstorming, SCAMPER, impacto-esfuerzo y matriz de decisión | Demuestra Alternativa seleccionada | 2.5 h |
+| 6. AMEF/FMEA básico: modo de falla, efecto, causa y controles | Demuestra Mini-AMEF de la solución | 1.5 h |
+| 7. Plan SMART, piloto, responsables, recursos e implementación | Demuestra Plan de acción | 2 h |
+| 8. Medición, efectividad, estandarización, prevención de recurrencia y cierre | Demuestra Caso completo y presentación ejecutiva | 2 h |
+| TOTAL |  | 16 h |
 
 ## Cómo se vive el programa
 
-1. Encuadre y delimitación del problema, síntomas y alcance.
-2. Recolección de evidencia y verificación de causas raíz.
-3. Comparación de alternativas y análisis AMEF básico.
-4. Planeación de acciones, medición, implementación y control.
-5. Verificación de efectividad, estandarización, evaluación y retroalimentación.
+1. Encuadre y definición del problema, alcance y síntomas.
+2. Análisis de causas y verificación con datos.
+3. Generación y evaluación de soluciones, incluido AMEF básico.
+4. Plan SMART, piloto, medición y control.
+5. Presentación del caso, estandarización y cierre.
 
 ## Resultados medibles
 
-- Problema delimitado y causa sustentada.
-- Alternativa seleccionada y plan SMART.
-- Evidencia de efectividad y prevención.
+- Declaración del problema y 5W2H.
+- Diagrama de causa y análisis de causa raíz.
+- Evidencia de verificación de la causa.
+- Matriz de alternativas y decisión.
 
 ## Diferenciador
 
-El equipo deja de saltar directamente a una acción y aprende a comprobar qué ocurre, qué causa puede explicarlo, qué alternativa conviene y cómo sabrá si funcionó.
+El curso cambia la forma de resolver problemas: el equipo deja de saltar directamente a una acción y aprende a comprobar qué está ocurriendo, qué causa puede explicarlo, qué alternativa conviene y cómo sabrá si la solución funcionó.
 
-***De reaccionar ante síntomas a resolver causas, verificar resultados y evitar recurrencias.***
+El enfoque combina la secuencia de definición, análisis, decisión, implementación y control con herramientas de 5W2H, 5 Porqués, Ishikawa, Pareto, hojas de verificación, matriz de decisión y una introducción a A3/8D. Tiene sentido para problemas operativos, de calidad, servicio, mantenimiento o proceso que requieren colaboración y seguimiento.
+
+El cambio se observa en un caso documentado con causa verificada, acciones responsables, fechas, indicadores y evidencia de efectividad.
+
+*De reaccionar ante síntomas a resolver causas, verificar resultados y evitar que el problema vuelva a ocurrir.*
 
 ## Sobre el instructor
 
