@@ -249,13 +249,22 @@ La referencia principal es la especificación maestra del Nivel 3 y las fuentes 
 
 Las fuentes consultadas, aprendizajes reutilizados, supuestos y A acordar deben registrarse por separado. No se presenta una capacidad de adopción como resultado garantizado sin línea base y validación.
 
-# **17. Puerta de aprobación y QA**
+# **17. Revisión, aprobación y control de calidad**
 
-- [ ] Módulos y horas coinciden con la especificación maestra.
-- [ ] Impactos tienen cambio observable, evidencia e indicador.
-- [ ] Productos de aprendizaje se distinguen de implementación real.
-- [ ] No hay placeholders ni recursos visuales faltantes.
-- [ ] HTML y PPTX se comparan contra la plantilla institucional.
+Antes de programar, cliente y consultor confirman por escrito el caso, modalidad, cupo, módulos, duración, fechas, entregables e inversión. El responsable del dato aprueba el archivo y su uso, y TI confirma el entorno. Si falta una definición, se conserva abierta y no se presenta como aprobada.
+
+Antes de entregar, se verifica que la suma de horas coincida, que las fuentes estén identificadas, que no haya afirmaciones no verificadas y que los productos correspondan con el temario.
+
+| Control | Responsable | Evidencia | Estado |
+| :---- | :---- | :---- | :---- |
+| Alcance, modalidad, cupo y calendario | Organización participante y consultor | Confirmación escrita | A acordar |
+| Temario, horas y productos | Consultor | Matriz de consistencia | Por validar |
+| Herramientas, datos y permisos | Responsable del dato y TI | Autorizaciones | A acordar |
+| Evaluación y transferencia | Consultor y responsable del área | Instrumentos y proyecto aplicado | Por validar |
+
+El cierre distingue tres resultados: **entorno verificado**, **participante evaluado** y **flujo aceptado por el dueño del proceso**. Un resultado pendiente se registra con responsable y siguiente paso.
+
+**Siguiente paso:** en la primera sesión se revisa el caso actual, se elige el proceso que el equipo necesita trabajar y se acuerda qué evidencia permitirá aceptar el piloto.
 
 ## **Resultados y transferencia**
 
