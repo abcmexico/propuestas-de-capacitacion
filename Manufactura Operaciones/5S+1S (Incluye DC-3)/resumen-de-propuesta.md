@@ -19,11 +19,8 @@ Público objetivo: Personal operativo y de almacén, responsables del área, sup
 
 ## Propuesta de valor
 
-La organización necesita decidir dónde ubicar las herramientas de uso frecuente y cómo controlar que vuelvan a su lugar. En un área donde las búsquedas varían entre personas o turnos, el curso ofrece un criterio compartido para relacionar el uso de cada artículo con su ubicación y sostener esa decisión durante el trabajo diario.
+El curso convierte búsquedas variables de herramientas y consumibles en decisiones verificables sobre selección, ubicación, limpieza, reposición y seguridad. El equipo trabaja con una línea base, clasificación ABC, tarjeta roja, 4P y controles visuales para construir una propuesta básica de organización y una auditoría simulada. La evidencia permite decidir qué probar en un piloto autorizado y cómo comparar búsquedas, devoluciones y acciones de cierre.
 
-El equipo analiza el flujo de retiro, devolución y reposición, prepara una clasificación por frecuencia y propone marcas que indican dónde va cada artículo y cuánto debe haber disponible. El croquis inicial, la propuesta de organización y la auditoría del ejercicio muestran qué decisiones están respaldadas y qué dudas debe resolver el responsable antes de cambiar el área.
-
-El valor para una organización con este problema está en contar con un piloto acotado y una forma de verificarlo. Su aplicación requiere acceso autorizado, información de uso y una persona que valide los cambios. Con esos insumos, el responsable puede decidir qué probar y cómo comparar búsquedas, devoluciones y acciones de cierre en condiciones equivalentes. El curso no compromete una reducción numérica ni una implementación en sitio.
 
 ## Temario
 
@@ -57,13 +54,8 @@ El valor para una organización con este problema está en contar con un piloto 
 
 ## Diferenciador
 
-Las personas participantes practican la secuencia completa de pedir una herramienta, localizarla, devolverla y revisar su ubicación al final del turno. A partir de la frecuencia de uso explican por qué asignan cada lugar, cómo se identifica y qué cantidad admite. La propuesta se somete a una búsqueda de prueba con el mismo criterio que se usaría al levantar la línea base.
+El diferenciador es practicar la secuencia completa de pedir una herramienta, localizarla, devolverla y comprobar su ubicación al cierre. La propuesta conecta frecuencia de uso, seguridad, señales y reposición con evidencias revisables. También distingue las prácticas 5S del hábito personal Shikari y usa una auditoría simulada para convertir hallazgos en acciones con responsables y plazos.
 
-La revisión de equipo asociada con Shitsuke comprueba si se cumple lo acordado. El componente Shikari añade una conducta personal que se puede observar al cierre de turno: devolver la herramienta, comprobar que quedó en su ubicación y avisar si detecta un faltante o una condición que el siguiente turno necesita conocer.
-
-Cada equipo presenta su croquis, la regla de devolución y un hallazgo de la auditoría simulada. El responsable del área puede revisar la relación entre la ubicación elegida, la evidencia y la acción propuesta antes de considerar un piloto.
-
-*El orden queda documentado cuando otra persona puede localizar la herramienta, devolverla y detectar un faltante siguiendo la misma regla.*
 
 ## Sobre el instructor
 
