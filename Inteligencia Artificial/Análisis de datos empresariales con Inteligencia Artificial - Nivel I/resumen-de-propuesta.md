@@ -3,62 +3,52 @@
 | Campo | Información |
 | --- | --- |
 | Experto | Ernesto Flores García |
-| Horas y sesiones | 33 h efectivas (36 h programadas) |
-| Modalidad | Por coordinar |
-| Número de participantes | Sujeto a confirmación según la dinámica y las condiciones del curso |
+| Horas y sesiones | 12 horas efectivas, 4 módulos de 3 horas. Los descansos se programan fuera del tiempo efectivo. La instalación previa se coordina aparte. |
+| Modalidad | Remota en vivo, con práctica individual. Presencial sujeto a coordinación de sede y equipo. |
+| Número de participantes | Se recomienda comenzar con 4 a 6 participantes para revisar evidencias individuales; cupo final por acordar. |
 
-## NIVEL I — ANÁLISIS DE DATOS EMPRESARIALES CON INTELIGENCIA ARTIFICIAL
-
-Convertir una pregunta de negocio en indicadores que el equipo pueda revisar y volver a calcular, con una base validada y un informe descriptivo reproducible.
+## Análisis de datos empresariales con Inteligencia Artificial - Nivel I
 
 ## Reto a cubrir
 
-En el caso hipotético, un equipo de atención de solicitudes internas busca saber en qué categorías y periodos se concentran los tiempos de atención más largos. Las fechas incompletas, los duplicados y las diferencias en las reglas de cierre pueden alterar las comparaciones y desviar la revisión del proceso.
+La situación de partida es los equipos suelen tener reportes y hojas de cálculo con datos de piezas, turnos, tiempos y costos. Hay que confirmar qué información tiene la organización participante y con qué frecuencia se actualiza. La brecha principal es no siempre queda claro qué filtros se aplicaron, cómo se trató un registro incompleto o qué denominador produjo un indicador. Así, dos personas pueden llegar a cifras distintas desde el mismo archivo. Si no se interviene, se invierte tiempo en conciliar reportes y se vuelve difícil sostener una recomendación de capacidad, calidad o mezcla de producción.
 
-Público objetivo: Profesionales de operaciones, calidad, RH, comercial, finanzas, administración y consultoría que preparan o interpretan información para tomar decisiones. El programa es de nivel inicial a intermedio y admite perfiles sin experiencia de programación.
+Público objetivo: Supervisores, analistas, ingenieros de procesos, calidad, planeación y responsables de reportes. No se requiere programar; sí manejar filtros y tablas básicas en Excel.
 
 ## Propuesta de valor
 
-El equipo adquiere un procedimiento común para decidir si los registros disponibles sostienen la cifra que piensa usar. En el caso de solicitudes internas, el grupo parte de una pregunta concreta, aclara qué representa cada fila y documenta las reglas que hacen comparables los tiempos de atención.
-
-Las fichas de indicadores y el informe de Quarto le permiten a otra persona revisar el cálculo, localizar cambios en los filtros y reconocer qué registros faltan. Esa trazabilidad ayuda a decidir si conviene revisar una categoría, pedir información adicional o ajustar primero la captura.
-
-Para usar el método en el puesto, la organización debe acordar una pregunta y un responsable del proceso, facilitar datos autorizados y confirmar el acceso al entorno de análisis. El grupo puede completar el curso con un caso sintético.
+Quien hoy recibe un archivo, arma una gráfica y depende de otra persona para repetirla aprenderá a convertir ese trabajo en un flujo documentado. El equipo se llevará un proyecto de práctica, un tablero local, una comparación de escenarios y un método para validar las cifras antes de usarlas. Para llevarlo a un caso real, necesitamos un archivo autorizado, una decisión concreta y a la persona que conoce el dato.
 
 ## Temario
 
 | MÓDULO | QUÉ PODRÁ HACER EL PARTICIPANTE | HORAS |
 | --- | --- | ---: |
-| 1. Problemas, premisas, hipótesis y prompting | Formular una pregunta verificable y preparar un prompt RAFA. | 3 h 40 min efectivas (4 h programadas) |
-| 2. Instalación, configuración e integración | Verificar un entorno de análisis reproducible. | 7 h 20 min efectivas (8 h programadas) |
-| 3. Tipos, calidad, preparación y validación de datos | Preparar y validar una base con reglas trazables. | 7 h 20 min efectivas (8 h programadas) |
-| 4. Estadística descriptiva, indicadores y distribuciones | Definir y calcular indicadores e interpretar variabilidad y distribución. | 7 h 20 min efectivas (8 h programadas) |
-| 5. Visualización, selección de gráficas y personalización | Seleccionar y personalizar gráficas para comunicar hallazgos. | 7 h 20 min efectivas (8 h programadas) |
-| **TOTAL** |  | **33 h efectivas (36 h programadas)** |
-
-Son 9 sesiones de 4 horas programadas, con 20 minutos de receso por sesión. Las horas efectivas por módulo se calculan descontando esos recesos. Las 3 horas de receso se suman a las 33 efectivas para completar las 36 programadas. El trabajo independiente es adicional.
+| 1. Preparación y calidad del dato | Abrir un proyecto ya verificado, importar Excel/CSV, reconocer errores, confirmar unidades y definir el indicador. Aislar los paquetes del proyecto. | 3 h |
+| 2. Statistics App | Calcular producción y calidad por turno, agrupar resultados y construir una gráfica que responda a una pregunta operativa. | 3 h |
+| 3. Dashboard App | Convertir el análisis en un tablero HTML local, probar el filtro de turno y contrastar la cifra mostrada con la tabla original. | 3 h |
+| 4. Prospectiva App y evaluación | Comparar dos planes bajo una restricción de capacidad. Correr un nuevo archivo sin que el instructor opere el equipo. | 3 h |
+| TOTAL |  | 12 h |
 
 ## Cómo se vive el programa
 
-1. Encuadre, diagnóstico y formulación de una pregunta de negocio verificable.
-2. Revisión de tipos, calidad, preparación y reglas de los datos.
-3. Cálculo de indicadores, análisis de variabilidad y selección de visualizaciones.
-4. Construcción de un informe reproducible con revisión humana.
-5. Presentación de hallazgos, evaluación y retroalimentación.
+1. Entrevista de alcance y verificación del entorno técnico.
+2. Preparación y calidad del dato con una cifra de control.
+3. Análisis, tablero y contraste de resultados con el cálculo independiente.
+4. Comparación de escenarios, recomendación y ejercicio individual.
+5. Evaluación, retroalimentación y repetición en el puesto.
 
 ## Resultados medibles
 
-- Formular una pregunta verificable y preparar una base con reglas documentadas de calidad.
-- Definir y calcular indicadores con unidades, denominadores y segmentación explícitos, e interpretar la variabilidad observada.
-- Elegir visualizaciones pertinentes y generar un informe reproducible de Quarto con supuestos, límites y evidencias de revisión humana.
+- Proyecto de práctica: Carpeta con datos ficticios, instrucciones, paquetes acordados y scripts o prompts de referencia. Permite repetir el flujo.
+- Análisis y tablero: Tabla de indicadores, gráfica y tablero local con los filtros acordados. Sirven para revisar la cifra por turno.
+- Tabla de escenarios: Objetivo, restricciones, resultados y recomendación en una página breve.
+- Evidencia individual: Ejercicio con un archivo nuevo, resultado obtenido y rúbrica con retroalimentación.
 
 ## Diferenciador
 
-La persona participante empieza por precisar la decisión y la evidencia que necesita. Luego usa prompts RAFA para pedir a Codex que ayude a plantear o revisar el procedimiento. El cálculo se ejecuta con código comprobable y se contrasta con conteos, unidades y denominadores antes de incorporar una cifra al informe.
+La prueba no consiste en que Codex produzca una respuesta convincente. Primero acordamos una cifra de control, luego revisamos cómo se obtiene y al final cada participante repite el ejercicio con otro archivo. El instructor evalúa la evidencia y la interpretación. La persona responsable del proceso decide si el resultado es apto para el trabajo real.
 
-En el caso de solicitudes internas, un tiempo extremo lleva al grupo a revisar fechas y reglas de cierre y a explicar la cobertura de la comparación. Esta forma de trabajo es pertinente cuando varias personas necesitan entender y repetir un análisis. El cambio se observa en la bitácora, las fichas de indicadores y el informe que otra persona puede regenerar.
-
-***Cada cifra del informe puede seguirse hasta la pregunta, los registros y el cálculo que la sostienen.***
+*El equipo no solo obtiene una gráfica: puede reconstruir la cifra, explicar qué significa y defender la decisión.*
 
 ## Sobre el instructor
 
