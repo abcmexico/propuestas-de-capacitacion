@@ -210,23 +210,24 @@ Exposición breve, diálogo guiado, demostración, práctica individual, anális
 
 # **13. Supuestos y Condiciones de Ejecución**
 
-- La duración de 12 horas proviene de la presentación: Factor Humano 4 h e IA 8 h.
+- La duración propuesta es de 12 horas: Factor Humano 4 h e IA 8 h.
 - Modalidad, cupo, calendario y herramientas se definirán con cliente.
 - El segmento de organización y comprador se mantiene como hipótesis validable.
 - Instrumentos, ponderaciones y calificación mínima se diseñarán después de aprobar alcance.
 - No se usarán datos sensibles sin autorización explícita.
 
-# **14. Supuestos, A acordar, límites y aprobaciones**
+# **14. Impacto esperado**
 
-- Modalidad, calendario, cupo, herramientas y caso práctico: **A acordar**.
-- El uso de información de la organización participante requiere autorización previa.
-- La propuesta es formativa; no certifica cumplimiento ni implementa sistemas.
+| Impacto | Cambio observable | Evidencia | Indicador sugerido |
+| :---- | :---- | :---- | :---- |
+| Criterio de liderazgo | La persona distingue liderazgo, uso de IA y responsabilidad humana | Caso aplicado y decisión argumentada | Evidencias completadas y revisadas |
+| Adopción responsable | El equipo identifica usos pertinentes y límites | Matriz de usos y controles | Usos validados por el área |
 
 # **15. Referencias y control de fuentes**
 
 | Fuente | Uso en la propuesta | Estado |
 | :---- | :---- | :---- |
-| Especificación maestra del curso | Temario, horas y productos | Por validar |
+| Temario y alcance acordados | Temario, horas y productos | Por validar |
 | Fuentes institucionales y técnicas autorizadas | Conceptos, riesgos y prácticas | Por validar |
 | Información y casos de la organización participante | Contextualización y transferencia | A acordar |
 
@@ -247,41 +248,15 @@ Exposición breve, diálogo guiado, demostración, práctica individual, anális
 5. Instrumentos y criterios de evaluación.
 6. Presentación como módulo independiente o como Curso 1 del programa AI Adopt.
 
-## **Impacto esperado**
+# **17. Revisión y aprobación**
 
-| Impacto | Cambio observable | Evidencia | Indicador sugerido |
+Antes de programar, la organización participante y el consultor confirman por escrito el alcance, modalidad, cupo, módulos, duración, fechas, entregables e inversión.
+
+| Aspecto | Responsable | Evidencia | Estado |
 | :---- | :---- | :---- | :---- |
-| Criterio de liderazgo | La persona distingue liderazgo, uso de IA y responsabilidad humana | Caso aplicado y decisión argumentada | Evidencias completadas y revisadas |
-| Adopción responsable | El equipo identifica usos pertinentes y límites | Matriz de usos y controles | Usos validados por el área |
+| Alcance, modalidad, cupo y calendario | Organización participante y consultor | Confirmación escrita | A acordar |
+| Caso, documentos y datos autorizados | Responsable de la organización participante | Autorización correspondiente | A acordar |
+| Evaluación y productos del curso | Consultor y responsable del área | Criterios y productos acordados | Por validar |
+| Continuidad y responsables | Organización participante | Siguiente paso acordado | A acordar |
 
-## **Referencias y control de fuentes**
-
-La referencia principal es la especificación maestra y las fuentes institucionales validadas.
-
-Las afirmaciones sobre adopción, liderazgo y uso seguro deben clasificarse como confirmadas, inferidas, recomendadas o A acordar antes de la aprobación institucional.
-
-# **17. Revisión, aprobación y control de calidad**
-
-- [ ] Módulos y horas coinciden con la especificación maestra.
-- [ ] Impactos tienen evidencia e indicador.
-- [ ] No hay placeholders ni afirmaciones no verificadas.
-- [ ] HTML y PPTX se comparan contra la plantilla institucional.
-
-## **Resultados y transferencia**
-
-| Resultado | Qué demuestra | Qué no demuestra |
-| :---- | :---- | :---- |
-| Evidencia de aprendizaje | Aplicación de un método de uso seguro | Aprobación organizacional |
-| Producto de trabajo | Caso de negocio utilizable | Implementación |
-| Borrador organizacional | Base para revisión interna | Política vigente |
-| Implementación | Aprobación y puesta en operación | Resultados futuros garantizados |
-
-## **Matriz de impacto**
-
-| Impacto | Cambio observable | Evidencia | Línea base | Indicador | Responsable | Horizonte |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| Confianza y uso seguro | La persona aplica IA con criterios comunes | Caso y reflexión guiada | Uso desigual | Casos con criterios explícitos | Responsable del área | Durante el curso |
-
-### Alineación de contenido v2.1
-
-La progresión es comprender el cambio, reconocer riesgos, practicar con una tarea real, construir un caso de negocio y decidir la continuidad. Los productos son el caso de negocio y las evidencias de uso seguro; la transferencia ocurre mediante revisión con el área. Quedan A acordar el caso, herramientas, licencias y criterios de evaluación. El límite es formativo: no certifica cumplimiento ni implementa sistemas. El cliente debe confirmar alcance, modalidad, cupo y autorización de producción.
+Si falta una definición, se conserva abierta y no se presenta como aprobada. La aprobación cubre el alcance, la modalidad, la duración, los participantes y el calendario.
