@@ -212,7 +212,6 @@ Exposición breve, diálogo guiado, demostración, práctica individual, anális
 - Modalidad, cupo, calendario y herramientas se definirán con cliente.
 - El segmento de organización y comprador se mantiene como hipótesis validable.
 - Instrumentos, ponderaciones y calificación mínima se diseñarán después de aprobar alcance.
-- Los descansos quedan fuera de las 12 horas efectivas.
 - No se usarán datos sensibles sin autorización explícita.
 
 # **13. Jornada y Cronograma**
