@@ -3,63 +3,54 @@
 | Campo | Información |
 | --- | --- |
 | Experto | Ernesto Flores García |
-| Horas y sesiones | 480 min (8 horas efectivas) |
-| Modalidad | Por coordinar |
-| Número de participantes | Sujeto a confirmación según la dinámica y las condiciones del curso |
+| Horas y sesiones | 8 horas efectivas |
+| Modalidad | Presencial, teórico-práctica |
+| Número de participantes | A acordar según supervisión, equipo y área disponible |
 
-## Trabajo en alturas
-
-Preparar una tarea hipotética de mantenimiento con un criterio común para revisar el arnés en piso, detenerse ante una condición insegura y comunicar el hallazgo.
+## Trabajo en Alturas — NOM-009-STPS-2011
 
 ## Reto a cubrir
 
-Antes de una intervención de mantenimiento con exposición a caída, el personal necesita reconocer qué debe comprobar y qué hacer si el equipo presenta un indicio de daño. La propuesta utiliza un caso hipotético para ejercitar esa decisión. El diagnóstico de una operación real queda pendiente.
+La situación de partida es personal que realiza, supervisa o coordina trabajos en altura. La brecha principal es criterios no homologados para planear, inspeccionar y utilizar sistemas contra caídas. Si no se interviene, exposición a caídas, uso incorrecto del equipo o respuesta descoordinada ante una emergencia. El curso trabaja sobre Practicar el uso correcto del arnés y verificar competencias antes de autorizar actividades.
 
-Público objetivo: Personal operativo de mantenimiento involucrado en la preparación de trabajos en altura. La organización objetivo es un centro de trabajo con esas tareas y cuyo contexto deberá validarse.
+Público objetivo: Personal operativo, supervisores, responsables de seguridad y coordinadores de emergencias
 
 ## Propuesta de valor
 
-La organización puede contar con un criterio compartido para revisar la preparación de una intervención y decidir cuándo detenerla. El curso vincula el análisis de una tarea hipotética con la revisión supervisada del arnés, de modo que la decisión sobre un hallazgo quede explicada y pueda revisarse con la supervisión.
-
-La hoja del caso, la lista de cotejo individual y el reporte previsto permiten identificar qué pasos domina el grupo y cuáles conviene reforzar. Para trasladar lo aprendido al puesto, será necesario confirmar modelos de arnés, instrucciones del fabricante, procedimientos y canal de reporte. La sesión requiere un espacio seguro a nivel de piso, arneses aptos para práctica y un cupo que permita observar a cada persona.
+La capacitación convierte la norma y los procedimientos de seguridad en comportamientos observables: planear, revisar, colocarse, ajustar, inspeccionar y retirar el arnés, además de comunicar condiciones inseguras.
 
 ## Temario
 
 | MÓDULO | QUÉ PODRÁ HACER EL PARTICIPANTE | HORAS |
 | --- | --- | ---: |
-| Marco normativo y responsabilidades | Distinguir las responsabilidades del patrón y del personal antes de la tarea. | 45 min |
-| Peligros, riesgos y planeación segura | Identificar peligros y decidir qué condiciones deben verificarse antes de iniciar. | 60 min |
-| EPP y sistemas contra caídas | Reconocer la función del arnés y de los demás componentes de un sistema personal. | 75 min |
-| Inspección y colocación correcta del arnés | Inspeccionar, colocar, ajustar y retirar el arnés en piso según las instrucciones del fabricante. | 90 min |
-| Anclajes, líneas, conectores y errores frecuentes | Reconocer en un caso documental las incompatibilidades o datos faltantes que deben escalarse. | 60 min |
-| Trabajo seguro, delimitación y condiciones inseguras | Justificar cuándo detener la tarea y a quién comunicar la condición insegura. | 45 min |
-| Emergencias, rescate y comunicación | Explicar cómo alertar y a quién escalar la emergencia planteada en aula. | 45 min |
-| Evaluación teórica, práctica y cierre | Resolver el caso y demostrar la inspección, colocación, ajuste y retiro del arnés en piso. | 60 min |
-| **TOTAL** |  | **480 min (8 horas efectivas)** |
-
-Los descansos se programan como tiempo adicional a las horas efectivas, conforme a la coordinación con la organización participante.
+| 1. Marco normativo y responsabilidades | Demuestra identificación de obligaciones y roles | 45 min |
+| 2. Peligros, riesgos y planeación segura | Demuestra análisis de peligros y controles | 60 min |
+| 3. EPP y sistemas contra caídas | Demuestra reconocimiento de componentes y usos | 75 min |
+| 4. Inspección y colocación correcta del arnés | Demuestra lista de cotejo de colocación, ajuste, inspección y retiro | 90 min |
+| 5. Anclajes, líneas, conectores y errores frecuentes | Demuestra identificación de condiciones de uso y errores | 60 min |
+| 6. Trabajo seguro, delimitación y condiciones inseguras | Demuestra aplicación de controles y comunicación | 45 min |
+| 7. Emergencias, rescate y comunicación | Demuestra revisión de acciones y canales de aviso | 45 min |
+| 8. Evaluación teórica, práctica y cierre | Demuestra examen y demostración supervisada | 60 min |
+| TOTAL |  | 8 horas efectivas |
 
 ## Cómo se vive el programa
 
-1. Encuadre, peligros y responsabilidades antes de una tarea de mantenimiento.
-2. Análisis del caso hipotético y definición de condiciones que obligan a detenerse.
-3. Inspección, colocación, ajuste y retiro del arnés apto para práctica, a nivel de piso.
-4. Revisión de hallazgos, comunicación de emergencia y decisión de retiro del equipo.
-5. Evaluación individual, retroalimentación y registro de los siguientes pasos.
+1. Encuadre normativo, responsabilidades y análisis de peligros.
+2. Planeación de controles y revisión de sistemas contra caídas.
+3. Demostración y práctica controlada de colocación, ajuste, inspección y retiro del arnés.
+4. Revisión de condiciones inseguras, comunicación y respuesta ante emergencias.
+5. Evaluación teórica, práctica supervisada y definición de transferencia.
 
 ## Resultados medibles
 
-- Identificar peligros y justificar qué condición del caso exige detener la preparación, mediante una hoja de análisis.
-- Inspeccionar, colocar, ajustar y retirar el arnés de práctica en piso, con registro individual en lista de cotejo.
-- Identificar en aula el destinatario y los datos que comunicaría ante una emergencia, mediante una respuesta escrita.
+- Evaluación teórica sobre normativa, peligros, planeación, EPP, inspección y controles.
+- Evaluación práctica mediante lista de cotejo de colocación, ajuste, inspección y retiro del arnés.
+- Los criterios de aprobación, ponderación y reevaluación quedan A acordar.
+- La transferencia requiere revisión con el responsable de seguridad y aplicación de procedimientos internos.
 
 ## Diferenciador
 
-En el caso de mantenimiento, cada persona practica la revisión del arnés y explica qué decisión tomaría ante una anomalía. Si el caso describe una costura dañada, registra el hallazgo, justifica por qué detendría la preparación y explica cómo identificaría el arnés para retirarlo del servicio y a quién avisaría.
-
-El desempeño queda documentado en una lista de cotejo individual durante el ejercicio con un arnés apto a nivel de piso. La decisión frente al defecto y el aviso de emergencia se revisan en respuestas de aula. La evidencia permite señalar el paso omitido y dar retroalimentación sobre la actuación propuesta.
-
-***Antes de iniciar el mantenimiento, la revisión del arnés deja por escrito qué defecto obliga a detener la preparación y a quién se reporta.***
+El curso integra responsabilidades, evaluación de riesgos, sistemas personales contra caídas, inspección y comunicación de emergencias. La práctica está deliberadamente limitada a la colocación, ajuste, inspección y retiro del arnés bajo supervisión.
 
 ## Sobre el instructor
 
