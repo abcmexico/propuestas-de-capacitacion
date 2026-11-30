@@ -1,9 +1,7 @@
-# PROPUESTA DE CAPACITACIÓN: IMPLEMENTACIÓN DE LA METODOLOGÍA 5S+1S PARA LA MEJORA CONTINUA
+# IMPLEMENTACIÓN DE LA METODOLOGÍA 5S+1S PARA LA MEJORA CONTINUA
 
-Cliente/proyecto: Por acordar  
 Organización objetivo: Organizaciones con áreas compartidas de herramientas y consumibles que necesitan reducir la variabilidad de las búsquedas y sostener reglas comunes de ubicación, devolución y reposición.  
 Ubicación: Modalidad presencial grupal; sede por acordar  
-Fecha: Sujeta a coordinación  
 Elaborado por: Ernesto Flores García  
 Versión: 0.1
 
@@ -208,6 +206,18 @@ Certificación de competencias, dictamen normativo, implementación en sitio, di
 
 El caso se trabaja como simulación. Para aplicar el taller en un área real, el cliente debe acordar permisos de acceso, observación, registro y alcance de cualquier práctica. Ante un riesgo no controlado se detiene la actividad y se informa al responsable. Las tarjetas rojas identifican artículos para decisión del cliente. El equipo practica con datos didácticos hasta contar con información y autorización del área.
 
+## Opciones de continuidad
+
+Estas opciones no forman parte de las 8 horas efectivas del curso base. Se pueden cotizar y calendarizar por separado después de confirmar el área, el alcance y la autorización del cliente.
+
+### Train the Trainers
+
+Formación de facilitadores internos para replicar los criterios de 5S+1S, conducir ejercicios de diagnóstico, aplicar listas de verificación, facilitar auditorías y dar seguimiento a los hábitos de cierre. El alcance puede incluir diseño de sesiones, práctica observada, instrumentos de evaluación y criterios para habilitar a los facilitadores internos.
+
+### Proyecto de implementación
+
+Acompañamiento para llevar la propuesta a un área real: diagnóstico en sitio, levantamiento de línea base, clasificación y decisión sobre artículos, diseño de ubicaciones y controles visuales, piloto autorizado, medición de resultados y seguimiento de acciones. El proyecto requiere una propuesta independiente con alcance, responsables, calendario, condiciones de seguridad, recursos, indicadores y criterios de cierre.
+
 # 13. Roles y Responsabilidades
 
 | Parte | Responsabilidades |
@@ -243,10 +253,10 @@ La adaptación de las evidencias al caso didáctico y los indicadores de seguimi
 
 | Jornada | Actividades | Duración efectiva | Descansos |
 |---|---|---:|---|
-| Una jornada propuesta. Fecha y horario sujetos a coordinación. | Módulos 1–3: fundamentos, diagnóstico y seguridad. | 135 min | Fuera del tiempo efectivo. |
-| Misma jornada | Módulos 4–8: selección, organización, limpieza, estandarización y hábitos. | 255 min | Fuera del tiempo efectivo. |
-| Misma jornada | Módulo 9: evaluación, presentación y plan de acción. | 90 min | Fuera del tiempo efectivo. |
-| **Total** | **9 módulos** | **8 horas efectivas (480 min)** | Calendario y pausas por acordar. |
+| Una jornada propuesta. Fecha y horario sujetos a coordinación. | Módulos 1–3: fundamentos, diagnóstico y seguridad. | 2.25 h | Fuera del tiempo efectivo. |
+| Misma jornada | Módulos 4–8: selección, organización, limpieza, estandarización y hábitos. | 4.25 h | Fuera del tiempo efectivo. |
+| Misma jornada | Módulo 9: evaluación, presentación y plan de acción. | 1.50 h | Fuera del tiempo efectivo. |
+| **Total** | **9 módulos** | **8 horas efectivas** | Calendario y pausas por acordar. |
 
 # 17. Revisión y aprobación
 
@@ -264,6 +274,3 @@ Cuando se identifique la organización, confirmar área, alcance, modalidad, sed
 | Aplicación en sitio o piloto | Autorización del responsable del área | Por acordar |
 | Presentación ejecutiva | Solicitud y aceptación de la entrega | Por acordar |
 
-## Cierre
-
-Propuesta para revisión. Organización, área, sede, cupo, fecha y aprobación quedan por acordar.
