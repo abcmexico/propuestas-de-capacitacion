@@ -3,56 +3,58 @@
 | Campo | Información |
 | --- | --- |
 | Experto | Ernesto Flores García |
-| Horas y sesiones | 8 horas efectivas en una sesión propuesta |
-| Modalidad | Presencial teórico-práctica |
-| Número de participantes | Sujeto a confirmación según equipo, área y supervisión disponible |
+| Horas y sesiones | 8 horas efectivas |
+| Modalidad | Presencial, teórico-práctica |
+| Número de participantes | A acordar según equipo y supervisión |
 
 ## Operación segura de montacargas
 
-Operación segura de montacargas. La organización podrá preparar y evaluar a personas operadoras mediante una experiencia teórico-práctica que conecta inspección, capacidad, estabilidad, circulación, maniobras y respuesta ante condiciones inseguras.
-
 ## Reto a cubrir
 
-Las organizaciones pueden tener criterios distintos para inspeccionar un montacargas, interpretar su capacidad, circular con peatones y decidir cuándo detener una maniobra. La necesidad es convertir esos controles en un desempeño observable y contar con evidencias para que el responsable interno defina autorización, refuerzo o reevaluación.
+La situación de partida es personal que opera o está en proceso de autorización. La brecha principal es criterios no homologados de inspección, estabilidad, circulación y maniobras. Si no se interviene, daños, lesiones, interrupciones o incumplimiento de procedimientos. El curso trabaja sobre Práctica con equipo autorizado y evaluación individual.
+
+Público objetivo: Operadores, supervisores y responsables de seguridad
 
 ## Propuesta de valor
 
-Se propone una sesión presencial de 8 horas basada en EC0288 y en los aspectos de seguridad de NOM-006-STPS-2023 que correspondan al centro de trabajo. El grupo combina explicación breve, demostraciones, ejercicios de inspección y estabilidad, maniobras supervisadas y evaluación individual, siempre que el equipo y el área sean funcionales y estén autorizados.
+La organización obtiene una experiencia integrada: el participante comprende por qué existe cada control, lo aplica en el equipo disponible y recibe retroalimentación antes de la evaluación final. Esto permite observar la diferencia entre asistir a una capacitación y demostrar una competencia operativa.
+
+Convertir la capacitación en desempeño observable mediante teoría, equipo real, checklist preoperacional, ejercicios de estabilidad, maniobras y evaluación individual.
 
 ## Temario
 
 | MÓDULO | QUÉ PODRÁ HACER EL PARTICIPANTE | HORAS |
 | --- | --- | ---: |
-| 1 | Explicar responsabilidades, riesgos y registros asociados con la operación segura. | 0.75 |
-| 2 | Identificar tipos, componentes críticos, desgaste y condiciones que impiden operar. | 0.75 |
-| 3 | Interpretar placa de capacidad, estabilidad y centro de gravedad antes de mover una carga. | 1 |
-| 4 | Ejecutar y documentar una inspección preoperacional con checklist. | 1 |
-| 5 | Aplicar reglas de circulación, visibilidad y convivencia con peatones. | 0.5 |
-| 6 | Realizar carga, traslado, estiba, desestiba y estacionamiento bajo supervisión. | 1.5 |
-| 7 | Reconocer riesgos de baterías, gas LP y ventilación y comunicar controles necesarios. | 0.5 |
-| 8 | Responder ante emergencias y demostrar su desempeño en la evaluación teórica y práctica. | 2 |
-| **TOTAL** |  | **8 horas** |
+| 1. Marco legal y responsabilidades | Demuestra comprensión de obligaciones y registros | 45 min |
+| 2. Tipos y componentes críticos | Demuestra identificación de componentes y desgaste | 45 min |
+| 3. Capacidad y estabilidad | Demuestra ejercicios con placa y límites de carga | 60 min |
+| 4. Inspección preoperacional | Demuestra checklist de condiciones críticas | 60 min |
+| 5. Circulación y puntos ciegos | Demuestra recorrido y reglas de convivencia | 30 min |
+| 6. Carga, estiba y desestiba | Demuestra práctica dirigida de maniobras | 90 min |
+| 7. Baterías, gas LP y ventilación | Demuestra identificación de riesgos y controles | 30 min |
+| 8. Emergencias y evaluación | Demuestra examen y demostración individual | 120 min |
+| TOTAL |  | 8 horas efectivas |
 
 ## Cómo se vive el programa
 
-1. Encuadre, diagnóstico de experiencia y reglas críticas de seguridad.
-2. Desarrollo de fundamentos, componentes, capacidad y estabilidad con ejemplos del equipo.
-3. Demostración de inspección preoperacional y revisión de condiciones para detenerse.
-4. Práctica rotativa de circulación, carga, estiba, desestiba y estacionamiento en un área delimitada.
-5. Evaluación teórica, demostración práctica individual, retroalimentación y definición de siguientes pasos.
+1. Encuadre y diagnóstico del reto.
+2. Explicación y demostración de herramientas.
+3. Práctica guiada con el caso del programa.
+4. Integración de evidencias, evaluación y retroalimentación.
+5. Definición de transferencia y siguientes pasos.
 
 ## Resultados medibles
 
-- Conocimiento: resultado del examen teórico sobre riesgos, capacidad, estabilidad, inspección y emergencias.
-- Inspección: checklist completado y condiciones críticas identificadas antes de operar.
-- Desempeño: lista de cotejo de circulación, carga, estiba, desestiba y estacionamiento.
-- Transferencia: recomendaciones para autorización, refuerzo o reevaluación, validadas por el responsable interno.
+- Evaluación teórica de normativa, riesgos, capacidad, estabilidad e inspección.
+- Evaluación práctica de inspección, circulación, carga, estiba, desestiba y estacionamiento.
+- Criterio sugerido: 25% teoría, 65% práctica y 10% reporte de condiciones inseguras; los criterios críticos son obligatorios.
+- Refuerzo y reevaluación: A acordar con la empresa.
 
 ## Diferenciador
 
-La propuesta no separa la explicación de la maniobra: conecta placa de capacidad, inspección, circulación y operación en una secuencia que puede observarse. La práctica incluye criterios críticos de seguridad y la evaluación considera el desempeño individual, sin presentar la capacitación como autorización permanente ni como certificación automática del estándar.
+El curso conecta cuatro momentos que suelen tratarse por separado: inspeccionar antes de operar, interpretar la capacidad, ejecutar la maniobra y reportar el riesgo. La evaluación práctica considera la secuencia completa y los criterios críticos de seguridad.
 
-El equipo real, el área autorizada, el checklist, la lista de cotejo y la retroalimentación permiten distinguir asistencia de desempeño demostrado. La aplicabilidad final depende de los procedimientos, equipos, EPP y controles que la organización participante valide.
+Los criterios críticos de seguridad son obligatorios y la práctica se realiza bajo supervisión en un área autorizada.
 
 ## Sobre el instructor
 
