@@ -19,11 +19,7 @@ Público objetivo: Comité de IA, líderes, procesos, transformación, datos, te
 
 ## Propuesta de valor
 
-Si la organización desarrolla capacidad de gobernanza práctica, podrá avanzar de usos dispersos y responsabilidades ambiguas a decisiones supervisadas y trazables mediante un RACI humano–IA, reglas de autonomía, controles y un plan de seguimiento, sujeto a la participación de las áreas responsables y a la aprobación institucional.
-
-La IA ya está entrando en las organizaciones. La decisión directiva no es si habrá uso de IA, sino si ese uso crecerá con claridad de responsabilidades, límites y control, o de forma fragmentada y difícil de supervisar.
-
-Este curso convierte esa preocupación en una agenda ejecutiva: qué usos priorizar, qué riesgos aceptar o escalar, quién decide, qué debe revisar una persona y qué condiciones deben cumplirse antes de avanzar. En 12 horas, las áreas de negocio, tecnología, datos, riesgos, privacidad y seguridad trabajan sobre un mismo proceso y construyen un lenguaje común para gobernarlo.
+El curso convierte la preocupación por el uso disperso de IA en una agenda práctica de responsabilidades y controles. Las áreas identifican usos y riesgos, asignan roles mediante RACI humano–IA, definen niveles de autonomía, supervisión y escalamiento, y preparan artefactos iniciales de política y seguimiento. La validación y aprobación institucional permanecen fuera del curso.
 
 ## Temario
 
@@ -55,13 +51,7 @@ Este curso convierte esa preocupación en una agenda ejecutiva: qué usos priori
 
 ## Diferenciador
 
-La organización necesita aprovechar la IA sin delegar indebidamente decisiones, responsabilidades o controles. Cuando no existe una conversación común entre negocio, tecnología, datos, riesgos, privacidad y seguridad, los usos se dispersan, las aprobaciones son ambiguas y los resultados generados por IA pueden utilizarse sin trazabilidad suficiente.
-
-Los participantes disponen de un lenguaje y un conjunto inicial de artefactos para decidir qué usos de IA pueden explorarse, quién debe aprobarlos, qué supervisión es necesaria, qué información puede utilizarse y cuándo debe escalarse una situación.
-
-Esta propuesta es adecuada cuando la organización está explorando o ampliando usos de IA y necesita ordenar responsabilidades, decisiones, controles y próximos pasos. Para aprovecharla, necesita aportar participantes con conocimiento de procesos y casos anonimizados o autorizados.
-
-No es la opción adecuada cuando se requiere una auditoría formal, una opinión legal, una certificación, una implementación técnica o la aprobación inmediata de una política institucional.
+El diferenciador es reunir negocio, tecnología, datos, riesgos, privacidad y seguridad alrededor de un mismo proceso y lenguaje común. La propuesta conecta usos, riesgos, responsabilidades, supervisión y seguimiento, y entrega artefactos iniciales para decidir qué explorar, quién aprueba y cuándo escalar, sin presentar la capacitación como auditoría, certificación o aprobación legal.
 
 ## Sobre el instructor
 
