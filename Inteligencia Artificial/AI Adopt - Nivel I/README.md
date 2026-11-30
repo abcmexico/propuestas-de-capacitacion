@@ -1,5 +1,7 @@
 # **PROPUESTA DE CAPACITACIÓN: La IA no te hará líder — Del miedo al mando**
 
+**Versión editorial:** 2.1
+
 **Nombre de trabajo sujeto a selección entre cinco alternativas estratégicas.**
 
 Ubicación: Por definir  

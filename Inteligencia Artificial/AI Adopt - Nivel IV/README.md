@@ -1,5 +1,7 @@
 # **PROPUESTA DE CAPACITACIÓN: AI Adopt Nivel 4 — Gobernanza práctica de IA**
 
+**Versión editorial:** 2.1
+
 Cliente: Organización participante / por definir  
 Ubicación: Por definir  
 Fecha: Por definir  

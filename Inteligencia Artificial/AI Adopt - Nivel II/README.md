@@ -1,5 +1,7 @@
 # **PROPUESTA DE CAPACITACIÓN: AI Adopt — Nivel 2: Comunicar para dirigir + IA en tu puesto y skills**
 
+**Versión editorial:** 2.1
+
 Ubicación: Por acordar con cliente  
 Fecha: 11 de noviembre de 2026  
 Elaborado por: Ernesto Flores García  

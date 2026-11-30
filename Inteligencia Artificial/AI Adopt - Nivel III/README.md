@@ -1,5 +1,7 @@
 # **PROPUESTA DE CAPACITACIÓN: Servicio que conecta + Asistentes de IA**
 
+**Versión editorial:** 2.1
+
 Cliente: Por acordar con cliente  
 Ubicación: Por acordar con cliente  
 Fecha: 2026-11-11  
