@@ -41,6 +41,7 @@ El cambio se observa en un caso documentado con causa verificada, acciones respo
 | :--- | :--- |
 | Curso | Solución estructurada de problemas |
 | Duración | 16 horas efectivas, en dos jornadas de 8 horas o formato acordado |
+| Número de módulos | 8 |
 | Modalidad | Presencial, híbrida o remota síncrona, por confirmar |
 | Público objetivo | Operación, supervisión, mandos medios, gerencia y dirección |
 | Cupo | Por confirmar |
