@@ -158,12 +158,12 @@ Fechas, modalidad, sede, participantes, EPP, área controlada, procedimientos, a
 
 La propuesta toma como referencia la NOM-009-STPS-2011, las fuentes técnicas autorizadas y los procedimientos internos de la organización. La versión normativa y el alcance para DC-3 deben validarse antes de usar el documento como base operativa.
 
-## 17. Puerta de aprobación y QA
+## 17. Revisión, aprobación y control de calidad
 
-- [ ] NOM y fuentes técnicas validadas.
-- [ ] Alcance práctico limitado al arnés y aprobado.
-- [ ] EPP, área y condiciones de seguridad confirmados.
-- [ ] Módulos y duración revisados: 8 horas.
-- [ ] Evaluación teórica y práctica aprobadas.
-- [ ] Entregables y criterios de DC-3 acordados.
-- [ ] Propuesta aprobada por la organización participante.
+Antes de programar, la organización participante y el instructor confirman por escrito el alcance, modalidad, cupo, módulos, duración, fechas, EPP, área controlada, entregables, criterios de evaluación y condiciones para emitir DC-3, si aplica. El responsable de seguridad valida el equipo, el área y los procedimientos internos. Si falta alguna definición crítica, se conserva como **A acordar** y la propuesta no se presenta como aprobada.
+
+Antes de entregar, se revisa que la suma de horas coincida con los módulos, que la referencia a la NOM-009-STPS-2011 sea consistente, que los instrumentos de evaluación correspondan al temario y que la práctica se limite a colocación, ajuste, inspección y retiro del arnés. También se verifica que no se presenten como incluidos el trabajo real en altura, la suspensión, el rescate o el montaje de andamios.
+
+El cierre distingue tres resultados: **entorno y equipo verificados**, **participante evaluado** y **evidencias aceptadas por el responsable de seguridad**. Un resultado pendiente se registra con responsable y siguiente paso.
+
+**Siguiente paso:** en la sesión inicial se revisan los riesgos y procedimientos de la organización, se confirma el equipo de protección disponible y se acuerda qué evidencia permitirá aceptar el piloto de capacitación.
