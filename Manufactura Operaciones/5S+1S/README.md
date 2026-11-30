@@ -212,11 +212,11 @@ Estas opciones no forman parte de las 8 horas efectivas del curso base. Se puede
 
 ### Train the Trainers
 
-Formación de facilitadores internos para replicar los criterios de 5S+1S, conducir ejercicios de diagnóstico, aplicar listas de verificación, facilitar auditorías y dar seguimiento a los hábitos de cierre. El alcance puede incluir diseño de sesiones, práctica observada, instrumentos de evaluación y criterios para habilitar a los facilitadores internos.
+Formación de facilitadores internos para replicar los criterios de 5S+1S, conducir ejercicios de diagnóstico, aplicar listas de verificación, facilitar auditorías y dar seguimiento a los hábitos de cierre. El alcance puede incluir diseño de sesiones, práctica observada, instrumentos de evaluación y criterios para habilitar a los facilitadores internos. **Duración propuesta: 16 horas adicionales.**
 
 ### Proyecto de implementación
 
-Acompañamiento para llevar la propuesta a un área real: diagnóstico en sitio, levantamiento de línea base, clasificación y decisión sobre artículos, diseño de ubicaciones y controles visuales, piloto autorizado, medición de resultados y seguimiento de acciones. El proyecto requiere una propuesta independiente con alcance, responsables, calendario, condiciones de seguridad, recursos, indicadores y criterios de cierre.
+Acompañamiento para llevar la propuesta a un área real: incluye Train the Trainers y la implementación en un área piloto dirigida por las personas participantes, con diagnóstico en sitio, levantamiento de línea base, clasificación y decisión sobre artículos, diseño de ubicaciones y controles visuales, piloto autorizado, medición de resultados y seguimiento de acciones. El proyecto requiere una propuesta independiente con alcance, responsables, calendario, condiciones de seguridad, recursos, indicadores y criterios de cierre. **Duración propuesta: 32 horas adicionales.**
 
 # 13. Roles y Responsabilidades
 
