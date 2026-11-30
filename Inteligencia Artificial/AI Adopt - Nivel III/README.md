@@ -40,13 +40,13 @@ El avance se observa cuando el equipo sabe dónde puede ayudar un asistente, tra
 
 ***De usar IA de forma aislada a convertir el conocimiento de un área en un proyecto que puede explicarse, revisarse y continuar.***
 
-# **2. Público objetivo y organización objetivo**
+## **Público objetivo y organización participante**
 
 El curso se dirige a líderes empresariales, responsables de procesos y profesionales de transformación, datos, tecnología, riesgos y cumplimiento que necesiten evaluar oportunidades de uso de IA, establecer límites de autonomía y diseñar controles prácticos.
 
 La organización participante, el caso de aplicación y las condiciones de transferencia se confirmarán con el cliente antes de iniciar.
 
-# **3. Entendimiento de la Necesidad**
+# **2. Entendimiento de la Necesidad**
 
 ## **Árbol del problema**
 
@@ -65,7 +65,7 @@ La organización participante, el caso de aplicación y las condiciones de trans
 - Resultado esperado: un proyecto de área con base de conocimiento, investigación o documento trabajado y una experiencia concreta de uso.
 - Restricciones relevantes: no incluye licencias, software ni integraciones a gran escala; viáticos a acordar.
 
-# **4. Ficha Técnica**
+# **3. Ficha Técnica**
 
 | Parámetro | Especificación |
 | :---- | :---- |
@@ -81,7 +81,7 @@ La organización participante, el caso de aplicación y las condiciones de trans
 | Referencia | Fuente AI Adopt; productos EC0301/EC0217.01 preparados para validación |
 | Entregables | Proyecto con base de conocimiento, investigación con fuentes, documento trabajado, presentación o tablero y evidencias del curso |
 
-# **5. Objetivos y Competencias**
+# **4. Objetivos y Competencias**
 
 ## **Objetivo General**
 
@@ -113,7 +113,7 @@ Al finalizar, la persona participante podrá aplicar asistentes de IA a una situ
 | 10 | Sesión práctica por equipo | Construir un proyecto del área | Proyecto integrador | Proyecto con base de conocimiento | 1.5 h |
 | **TOTAL** |  |  |  |  | **16 h** |
 
-# **7. Metodología de Impartición**
+# **6. Metodología de Impartición**
 
 El curso se desarrollará mediante exposición breve, demostraciones, casos, simulaciones de servicio, prácticas guiadas, trabajo colaborativo y retroalimentación. Se requiere información y casos autorizados; si no están disponibles, se usará un caso didáctico explícitamente identificado.
 
@@ -126,6 +126,14 @@ El curso se desarrollará mediante exposición breve, demostraciones, casos, sim
 5. Retroalimentación y consolidación.
 6. Evaluación, compromiso de aplicación y cierre.
 
+# **7. Productos, evidencias y transferencia**
+
+| Producto | Uso posterior | Evidencia | Aprobador |
+| :---- | :---- | :---- | :---- |
+| Proyecto de área con fuentes autorizadas | Continuidad del proyecto | Proyecto revisado | Responsable del área |
+| Documento y presentación del proyecto | Comunicación de resultados | Entregable aplicado | Organización participante |
+| Plan de siguientes pasos | Continuidad y responsables | Acuerdos de seguimiento | Organización participante |
+
 # **8. Evaluación y Transferencia al Puesto**
 
 - Evaluación diagnóstica: sí; instrumento por diseñar y validar.
@@ -137,21 +145,29 @@ El curso se desarrollará mediante exposición breve, demostraciones, casos, sim
 - Transferencia al puesto: continuar el proyecto de área con documentos, fuentes y herramientas autorizadas.
 - Seguimiento posterior: por acordar; la fuente contempla continuidad de programa, no un plazo específico.
 
-# **9. Materiales y Recursos**
+# **9. Impacto esperado**
 
-## **Materiales Proporcionados por cliente / proveedor**
+| Impacto | Cambio observable | Evidencia | Indicador sugerido |
+| :---- | :---- | :---- | :---- |
+| Proyectos de área | El equipo convierte conocimiento real en un proyecto asistido por IA | Proyecto con fuentes autorizadas | Proyecto revisado por el área |
+| Servicio y colaboración | El uso de asistentes conserva criterios de servicio y trato humano | Caso, instrucciones y revisión | Evidencias de aplicación |
+| Transferencia | El equipo define continuidad y responsables | Plan de siguientes pasos | Seguimiento acordado |
+
+# **10. Materiales y Recursos**
+
+## **Materiales proporcionados por la organización participante y el consultor**
 
 - Presentación y guía de actividades.
 - Plantillas de instrucciones, proyectos, bases de conocimiento, investigación y revisión de entregables.
 - Instrumentos de evaluación y reporte de evidencias, sujetos a QA.
 
-## **Recursos que Debe Proporcionar la organización cliente**
+## **Recursos que debe proporcionar la organización participante**
 
 - Espacio o plataforma y equipo de participantes.
 - Caso, información y documentos autorizados.
 - Patrocinador, responsable interno y tiempo protegido.
 
-# **10. Requerimientos para la Empresa Cliente**
+# **11. Requerimientos para la organización participante**
 
 | Requerimiento | Responsable | Especificación |
 | :---- | :---- | :---- |
@@ -161,7 +177,7 @@ El curso se desarrollará mediante exposición breve, demostraciones, casos, sim
 | Participantes | Cliente | Perfiles del público objetivo; número por validar |
 | Coordinación logística | Cliente / cliente | Fecha, horario, sede y accesos por acordar |
 
-# **11. Alcance, Exclusiones y Condiciones**
+# **12. Alcance, Exclusiones y Condiciones**
 
 ## **Incluye**
 
@@ -183,7 +199,7 @@ El curso se desarrollará mediante exposición breve, demostraciones, casos, sim
 - El temario acordado controla módulos, tiempos y alcance.
 - Los cambios de alcance, participantes, sede, modalidad o duración se validarán antes de impartir.
 
-# **12. Roles y Responsabilidades**
+# **13. Roles y Responsabilidades**
 
 | Parte | Responsabilidades |
 | :---- | :---- |
@@ -199,7 +215,7 @@ El curso se desarrollará mediante exposición breve, demostraciones, casos, sim
 - Las herramientas, licencias, documentos y fuentes serán autorizados por la organización; no se inventan.
 - Los cambios de alcance se validarán antes de la impartición.
 
-# **13. Jornada y Cronograma**
+# **16. Jornada y Cronograma**
 
 | Jornada | Actividades | Duración |
 | :---- | :---- | :---- |
@@ -227,13 +243,13 @@ Los A acordar requieren validación; el límite es formativo y la aprobación co
 
 Se deben confirmar organización, caso, documentos autorizados, herramientas, licencias, participantes, criterios de evaluación y continuidad. El curso no equivale a implementación técnica ni garantiza resultados económicos.
 
-## **Decisión requerida del cliente**
+## **Decisión requerida de la organización participante**
 
 El cliente debe confirmar la decisión sobre proyecto, responsable, condiciones y siguiente paso.
 
 Confirmar organización participante, caso de proyecto, modalidad, cupo, herramientas, calendario y criterios de evaluación.
 
-# **14. Impacto esperado**
+## **Complemento de impacto y transferencia**
 
 | Impacto | Cambio observable | Evidencia | Indicador sugerido |
 | :---- | :---- | :---- | :---- |
