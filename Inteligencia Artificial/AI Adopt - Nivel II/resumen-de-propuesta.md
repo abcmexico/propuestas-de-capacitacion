@@ -19,11 +19,7 @@ Público objetivo: Líderes, responsables de procesos y profesionales de transfo
 
 ## Propuesta de valor
 
-Si la organización desarrolla capacidad para aplicar IA en el puesto, podrá avanzar de tareas repetitivas y comunicación fragmentada a una práctica asistida, reutilizable y revisable mediante diseño de instrucciones, construcción de una skill y experimentación situada, sujeto a contar con un caso real y herramientas disponibles.
-
-La organización ya puede estar experimentando con IA, pero todavía necesita convertir ese interés en una práctica de puesto que tenga propósito, criterios y resultados revisables. La oportunidad no consiste en acumular prompts, sino en mejorar la manera en que cada persona comunica, decide y ejecuta una tarea real.
-
-Este programa lleva a las personas participantes desde una necesidad concreta de su puesto hasta instrucciones reutilizables y una skill probada. La organización toma una decisión mejor informada sobre qué continuar, sin prometer ahorros o rentabilidad que todavía no cuentan con línea base. La práctica cambia cuando una tarea real se convierte en una forma de trabajo revisable y puede continuar hacia proyectos, Campeones IA o gobernanza.
+El curso convierte una tarea repetitiva del puesto en una práctica asistida, documentada y reutilizable. Las personas mejoran la comunicación, identifican cinco usos diarios, crean una biblioteca de instrucciones, construyen y prueban una skill y registran un compromiso de transferencia. La organización obtiene evidencia para decidir qué prácticas continuar, sin prometer ahorros no medidos.
 
 ## Temario
 
@@ -58,13 +54,7 @@ Este programa lleva a las personas participantes desde una necesidad concreta de
 
 ## Diferenciador
 
-Las personas realizan tareas repetibles y se comunican entre áreas, pero el uso de IA todavía no está integrado a una práctica del puesto ni documentado de manera reutilizable.
-
-La persona transforma una tarea real en instrucciones, una skill y un kit de uso que puede probar, revisar y llevar a su trabajo cotidiano.
-
-Es adecuado cuando la organización necesita convertir una base inicial de confianza en aplicación concreta por puesto.
-
-El avance se observa cuando se documentan usos diarios de IA, se prueba una skill sobre una tarea real y se define un compromiso de transferencia y revisión.
+El diferenciador es trabajar sobre una tarea real y recorrer la cadena completa: comunicación clara, instrucciones reutilizables, skill probada y uso cotidiano. La práctica deja un artefacto revisable y un registro de transferencia, conectando la adopción individual con una posible evolución hacia proyectos, Campeones IA o gobernanza.
 
 ## Sobre el instructor
 
