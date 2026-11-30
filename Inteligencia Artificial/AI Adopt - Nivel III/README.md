@@ -208,14 +208,14 @@ El curso se desarrollará mediante exposición breve, demostraciones, casos, sim
 | Cliente | Convocatoria, información autorizada, instalaciones y coordinación. |
 | Participantes | Asistencia, participación, actividades y aplicación de lo aprendido. |
 
-## **Supuestos, A acordar, límites y aprobaciones**
+# **14. Supuestos, A acordar, límites y aprobaciones**
 
 - Se contará con patrocinador directivo, responsable interno y tiempo protegido.
 - Los casos y datos estarán autorizados antes de usarse.
 - Las herramientas, licencias, documentos y fuentes serán autorizados por la organización; no se inventan.
 - Los cambios de alcance se validarán antes de la impartición.
 
-# **16. Jornada y Cronograma**
+# **15. Jornada y Cronograma**
 
 | Jornada | Actividades | Duración |
 | :---- | :---- | :---- |
@@ -257,7 +257,7 @@ Confirmar organización participante, caso de proyecto, modalidad, cupo, herrami
 | Servicio y colaboración | El uso de asistentes conserva criterios de servicio y trato humano | Caso, instrucciones y revisión | Evidencias de aplicación |
 | Transferencia | El equipo define continuidad y responsables | Plan de siguientes pasos | Seguimiento validado |
 
-# **15. Referencias y control de fuentes**
+# **16. Referencias y control de fuentes**
 
 | Referencia | Uso en la propuesta |
 |---|---|
@@ -267,7 +267,7 @@ Confirmar organización participante, caso de proyecto, modalidad, cupo, herrami
 
 Los supuestos y aspectos pendientes de definición se distinguirán de la información confirmada. Las fuentes y materiales proporcionados por la organización participante se utilizarán únicamente con su autorización.
 
-# **16. Revisión y aprobación**
+# **17. Revisión y aprobación**
 
 Antes de programar, la organización participante y el consultor confirman por escrito el alcance, modalidad, cupo, módulos, duración, fechas, entregables e inversión. La organización participante valida el caso, los datos o documentos que autoriza compartir y las condiciones para realizar las actividades.
 
