@@ -19,11 +19,7 @@ Público objetivo: Líderes, responsables de procesos y profesionales de transfo
 
 ## Propuesta de valor
 
-Si la organización desarrolla confianza y criterio inicial para usar IA, podrá avanzar de la experimentación aislada y el miedo a una primera aplicación segura y útil mediante práctica guiada, reflexión sobre hábitos y un caso de negocio, sujeto a contar con tareas reales y tiempo de aplicación.
-
-La organización no necesita únicamente conocer más herramientas de inteligencia artificial; necesita que las personas puedan incorporarlas a su trabajo sin perder criterio, responsabilidad ni conexión con el negocio. El reto inicial es pasar del interés o la experimentación aislada a una forma de trabajo que combine factor humano, uso seguro y aplicación concreta.
-
-Este programa convierte esa necesidad en una experiencia práctica. Las personas participantes trabajan con instrucciones, documentos, investigación, correos, minutas, reportes y presentaciones para tomar una decisión: qué puede mejorar, qué debe revisarse y cómo sostener un hábito de uso responsable. La práctica cambia cuando el equipo deja de experimentar de forma aislada y construye un primer caso de negocio con evidencias para continuar el programa AI Adopt.
+El curso transforma la curiosidad o el temor ante la IA en una primera práctica responsable conectada con el trabajo. Las personas exploran hábitos, límites y usos seguros; aplican el método RAFA a documentos, investigación y tareas diarias; y construyen un primer caso de negocio con evidencia para decidir qué continuar.
 
 ## Temario
 
@@ -57,13 +53,7 @@ Este programa convierte esa necesidad en una experiencia práctica. Las personas
 
 ## Diferenciador
 
-El curso conecta factor humano, uso seguro y aplicación práctica. La persona no solo conoce herramientas: cambia una práctica concreta, produce una evidencia y reconoce qué requiere validación organizacional.
-
-Las personas reciben información fragmentada sobre IA, pero no siempre cuentan con confianza, criterios de uso seguro ni una primera aplicación conectada con su trabajo.
-
-La persona pasa de observar o experimentar sin método a utilizar IA en una tarea concreta, reconocer sus límites y explicar el valor de un primer caso.
-
-Es adecuado para organizaciones que necesitan un punto de entrada común antes de avanzar hacia la aplicación por puesto, los proyectos de área y la gobernanza.
+El diferenciador es integrar factor humano, uso seguro y aplicación concreta en una sola experiencia. Cada participante pasa de experimentar sin método a resolver una tarea real, reconocer límites y explicar el valor de un caso inicial. El curso crea un punto de entrada común antes de avanzar hacia aplicaciones por puesto, proyectos de área o gobernanza.
 
 ## Sobre el instructor
 
