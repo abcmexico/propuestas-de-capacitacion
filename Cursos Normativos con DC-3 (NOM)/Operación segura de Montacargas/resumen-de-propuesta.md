@@ -56,6 +56,4 @@ El equipo real, el área autorizada, el checklist, la lista de cotejo y la retro
 
 ## Sobre el instructor
 
-Ernesto Flores García es el instructor y responsable técnico propuesto para el programa. Su función comprende preparar contenidos, conducir la explicación, supervisar la práctica, aplicar los instrumentos y entregar retroalimentación. Las cifras verificadas de años de experiencia, personas capacitadas y empresas atendidas están pendientes de integrar antes de la versión final; no se presentan cifras estimadas. La disponibilidad de una fotografía profesional también queda por acordar.
-
-
+Consultor, líder operativo e instructor con 25+ años de experiencia en manufactura, mejora continua, liderazgo, calidad, seguridad y transformación con Inteligencia Artificial. Agente Capacitador Externo registrado ante la STPS, imparte cursos desde 2006 en sesiones individuales y grupos de hasta 200 participantes. Ha capacitado a más de 2,000 personas y ocupado posiciones directivas en BIC México, General Electric (GE Oil & Gas), John Crane, FXI y Array Marketing. Forma en operaciones, liderazgo, IA aplicada y diseño instruccional.
