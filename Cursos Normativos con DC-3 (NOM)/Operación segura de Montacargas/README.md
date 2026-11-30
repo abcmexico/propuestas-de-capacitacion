@@ -2,29 +2,45 @@
 
 ## 1. Resumen ejecutivo
 
+La operación segura de un montacargas no depende únicamente de conocer el equipo: exige reconocer condiciones inseguras, respetar límites de capacidad, coordinarse con peatones y detener la operación cuando el riesgo no puede controlarse. La propuesta convierte esos comportamientos en una práctica observable y evaluable.
+
+El curso está diseñado para organizaciones que necesitan fortalecer la preparación de operadores, supervisores o personal en proceso de autorización. Parte de un marco normativo y termina con evidencia individual para que el responsable interno determine los siguientes pasos.
+
 Capacitación teórico-práctica de 8 horas basada en el EC0288 y alineada con los aspectos aplicables de la NOM-006-STPS-2023. El participante identifica riesgos, inspecciona el equipo, realiza maniobras seguras y demuestra su desempeño en evaluación teórica y práctica.
 
 ### Propuesta de valor
+
+La organización obtiene una experiencia integrada: el participante comprende por qué existe cada control, lo aplica en el equipo disponible y recibe retroalimentación antes de la evaluación final. Esto permite observar la diferencia entre asistir a una capacitación y demostrar una competencia operativa.
 
 Convertir la capacitación en desempeño observable mediante teoría, equipo real, checklist preoperacional, ejercicios de estabilidad, maniobras y evaluación individual.
 
 ### Diferenciador
 
+El curso conecta cuatro momentos que suelen tratarse por separado: inspeccionar antes de operar, interpretar la capacidad, ejecutar la maniobra y reportar el riesgo. La evaluación práctica considera la secuencia completa y los criterios críticos de seguridad.
+
 Los criterios críticos de seguridad son obligatorios y la práctica se realiza bajo supervisión en un área autorizada.
 
 ### Arquitectura modular y distribución de tiempos
+
+La progresión lleva de las responsabilidades y componentes del equipo a la estabilidad, la inspección, la circulación y las maniobras. El cierre integra emergencias, evaluación teórica, demostración práctica y retroalimentación.
 
 Ocho módulos: marco legal; equipo; estabilidad; inspección; circulación; maniobras; baterías/gas LP; emergencias y evaluación.
 
 ### Productos, evidencias y transferencia
 
+Cada producto responde a una pregunta de aceptación: ¿la persona conoce los riesgos?, ¿puede inspeccionar?, ¿puede maniobrar?, ¿puede reconocer cuándo detenerse y reportar? La transferencia se completa cuando el responsable interno revisa los resultados y define autorización, refuerzo o reevaluación.
+
 Asistencia, examen teórico, checklist, lista de cotejo práctica, resultados y recomendaciones. La autorización operativa y la continuidad dependen de la organización participante.
 
 ### Supuestos, acuerdos, límites y aprobaciones
 
+La propuesta presupone un equipo funcional y un entorno controlado, pero no afirma que esas condiciones existan hasta que la organización participante las confirme. Aprobar la evaluación tampoco equivale automáticamente a una autorización permanente para operar.
+
 La capacitación no sustituye procedimientos internos, análisis de riesgos, autorización de operación ni controles de seguridad. Lo no confirmado queda **A acordar**.
 
 ### Decisión requerida del cliente
+
+Antes de calendarizar la práctica, la organización debe decidir qué tipo de equipo se utilizará, quién validará el área, qué participantes serán evaluados y qué evidencia necesita para continuar con su proceso interno.
 
 La organización participante confirmará equipo, área, participantes, EPP, responsable de seguridad, calendario y condiciones para emitir DC-3, si aplica.
 
