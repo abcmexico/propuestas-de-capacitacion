@@ -194,14 +194,14 @@ El curso se desarrollará mediante exposición breve, demostraciones, casos, sim
 | Cliente | Convocatoria, información autorizada, instalaciones y coordinación. |
 | Participantes | Asistencia, participación, actividades y aplicación de lo aprendido. |
 
-# **14. Supuestos, A acordar, límites y aprobaciones**
+## **Supuestos, A acordar, límites y aprobaciones**
 
 - Se contará con patrocinador directivo, responsable interno y tiempo protegido.
 - Los casos y datos estarán autorizados antes de usarse.
 - Las herramientas, licencias, documentos y fuentes serán autorizados por la organización; no se inventan.
 - Los cambios de alcance se validarán antes de la impartición.
 
-# **14. Jornada y Cronograma**
+# **13. Jornada y Cronograma**
 
 | Jornada | Actividades | Duración |
 | :---- | :---- | :---- |
@@ -235,7 +235,7 @@ El cliente debe confirmar la decisión sobre proyecto, responsable, condiciones 
 
 Confirmar organización objetivo, caso de proyecto, modalidad, cupo, herramientas, calendario, criterios de evaluación y autorización de productos visuales.
 
-# **15. Impacto esperado**
+# **14. Impacto esperado**
 
 | Impacto | Cambio observable | Evidencia | Indicador sugerido |
 | :---- | :---- | :---- | :---- |
@@ -243,30 +243,20 @@ Confirmar organización objetivo, caso de proyecto, modalidad, cupo, herramienta
 | Servicio y colaboración | El uso de asistentes conserva criterios de servicio y trato humano | Caso, instrucciones y revisión | Evidencias de aplicación |
 | Transferencia | El equipo define continuidad y responsables | Plan de siguientes pasos | Seguimiento validado |
 
-# **16. Referencias y control de fuentes**
+# **15. Referencias y control de fuentes**
 
 La referencia principal es la especificación maestra del Nivel 3 y las fuentes institucionales autorizadas.
 
 Las fuentes consultadas, aprendizajes reutilizados, supuestos y A acordar deben registrarse por separado. No se presenta una capacidad de adopción como resultado garantizado sin línea base y validación.
 
-# **17. Revisión, aprobación y control de calidad**
+# **16. Revisión, aprobación y control de calidad**
 
-Antes de programar, cliente y consultor confirman por escrito el caso, modalidad, cupo, módulos, duración, fechas, entregables e inversión. El responsable del dato aprueba el archivo y su uso, y TI confirma el entorno. Si falta una definición, se conserva abierta y no se presenta como aprobada.
+- [ ] Módulos, bloques y horas coinciden con la especificación maestra.
+- [ ] Impactos tienen evidencia e indicador.
+- [ ] No hay placeholders ni datos de cliente no confirmados.
+- [ ] HTML y PPTX se comparan contra la plantilla institucional.
 
-Antes de entregar, se verifica que la suma de horas coincida, que las fuentes estén identificadas, que no haya afirmaciones no verificadas y que los productos correspondan con el temario.
-
-| Control | Responsable | Evidencia | Estado |
-| :---- | :---- | :---- | :---- |
-| Alcance, modalidad, cupo y calendario | Organización participante y consultor | Confirmación escrita | A acordar |
-| Temario, horas y productos | Consultor | Matriz de consistencia | Por validar |
-| Herramientas, datos y permisos | Responsable del dato y TI | Autorizaciones | A acordar |
-| Evaluación y transferencia | Consultor y responsable del área | Instrumentos y proyecto aplicado | Por validar |
-
-El cierre distingue tres resultados: **entorno verificado**, **participante evaluado** y **flujo aceptado por el dueño del proceso**. Un resultado pendiente se registra con responsable y siguiente paso.
-
-**Siguiente paso:** en la primera sesión se revisa el caso actual, se elige el proceso que el equipo necesita trabajar y se acuerda qué evidencia permitirá aceptar el piloto.
-
-## **Resultados y transferencia**
+# **17. Resultados y transferencia**
 
 | Resultado | Qué demuestra | Qué no demuestra |
 | :---- | :---- | :---- |
