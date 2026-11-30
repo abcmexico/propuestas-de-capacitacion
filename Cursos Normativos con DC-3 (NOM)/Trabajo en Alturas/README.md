@@ -146,24 +146,44 @@ La práctica se suspende si el equipo, EPP, área o controles no son adecuados. 
 
 Fechas, modalidad, sede, participantes, EPP, área controlada, procedimientos, análisis de riesgos, permisos, responsable de seguridad, criterios de aprobación, reevaluación y DC-3.
 
-## 15. Impacto esperado
+## 15. Referencias y control de fuentes
 
-| Cambio observable | Evidencia | Indicador | Responsable |
-|---|---|---|---|
-| Inspección adecuada del arnés | Lista de cotejo | Inspecciones sin omisiones críticas | Seguridad |
-| Uso correcto del arnés | Evaluación práctica | Participantes que cumplen la secuencia | Supervisor |
-| Mejor planeación | Análisis de riesgos y recomendaciones | Controles documentados antes del trabajo | Organización participante |
+| Referencia | Uso |
+|---|---|
+| NOM-009-STPS-2011 | Condiciones de seguridad para realizar trabajos en altura |
+| Fuentes técnicas autorizadas | Equipo de protección, inspección y práctica controlada del arnés |
+| Procedimientos internos | Planeación, permisos, análisis de riesgos, supervisión y emergencias |
+| Instrumentos del curso | Evaluación teórica, lista de cotejo práctica y evidencias |
 
-## 16. Referencias normativas y control de fuentes
+La organización participante debe validar la versión normativa aplicable, el alcance práctico y los requisitos vigentes para DC-3 antes de usar el documento como base operativa.
 
-La propuesta toma como referencia la NOM-009-STPS-2011, las fuentes técnicas autorizadas y los procedimientos internos de la organización. La versión normativa y el alcance para DC-3 deben validarse antes de usar el documento como base operativa.
+## 16. Jornada y Cronograma
+
+| Jornada | Actividades | Duración programada |
+|---|---|---:|
+| Jornada única | Módulos 1 a 8, práctica controlada y evaluaciones | 8 horas |
+| **Total** | Capacitación, práctica, evaluación y retroalimentación | **8 horas programadas** |
 
 ## 17. Revisión, aprobación y control de calidad
 
-Antes de programar, la organización participante y el instructor confirman por escrito el alcance, modalidad, cupo, módulos, duración, fechas, EPP, área controlada, entregables, criterios de evaluación y condiciones para emitir DC-3, si aplica. El responsable de seguridad valida el equipo, el área y los procedimientos internos. Si falta alguna definición crítica, se conserva como **A acordar** y la propuesta no se presenta como aprobada.
+### Decisión requerida de la organización participante
 
-Antes de entregar, se revisa que la suma de horas coincida con los módulos, que la referencia a la NOM-009-STPS-2011 sea consistente, que los instrumentos de evaluación correspondan al temario y que la práctica se limite a colocación, ajuste, inspección y retiro del arnés. También se verifica que no se presenten como incluidos el trabajo real en altura, la suspensión, el rescate o el montaje de andamios.
+- [ ] Aprobar el alcance práctico limitado a colocación, ajuste, inspección y retiro del arnés.
+- [ ] Confirmar EPP, área controlada, participantes y responsable de seguridad.
+- [ ] Validar módulos, duración, evaluación y entregables.
+- [ ] Acordar criterios de reevaluación, autorización, plan de rescate y DC-3, si aplica.
 
-El cierre distingue tres resultados: **entorno y equipo verificados**, **participante evaluado** y **evidencias aceptadas por el responsable de seguridad**. Un resultado pendiente se registra con responsable y siguiente paso.
+### Puerta formal de aprobación
 
-**Siguiente paso:** en la sesión inicial se revisan los riesgos y procedimientos de la organización, se confirma el equipo de protección disponible y se acuerda qué evidencia permitirá aceptar el piloto de capacitación.
+| Decisión | Evidencia | Estado |
+|---|---|---|
+| Alcance, módulos y duración | Confirmación escrita de la organización participante | A acordar |
+| EPP, área y condiciones de seguridad | Validación del responsable de seguridad | A acordar |
+| Evaluación y evidencias | Instrumentos revisados y aceptados | A acordar |
+| DC-3 y autorización de trabajo | Confirmación del proceso aplicable | A acordar |
+
+Antes de programar, la organización participante y el instructor confirman por escrito el alcance, modalidad, cupo, módulos, duración, fechas, EPP, área controlada, entregables y condiciones de seguridad. Si falta una definición crítica, se conserva como **A acordar** y no se presenta como aprobada.
+
+Antes de entregar, se revisa que la suma de horas coincida con los módulos, que la referencia a la NOM-009-STPS-2011 sea consistente y que la práctica se limite a colocación, ajuste, inspección y retiro del arnés. No se presentan como incluidos el trabajo real en altura, la suspensión, el rescate ni el montaje de andamios.
+
+**Siguiente paso:** en la sesión inicial se revisan los riesgos y procedimientos, se confirma el EPP disponible y se acuerda qué evidencia permitirá aceptar el piloto de capacitación.

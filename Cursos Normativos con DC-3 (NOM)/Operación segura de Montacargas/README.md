@@ -142,22 +142,44 @@ El equipo y el área serán funcionales y autorizados; los participantes cumplir
 
 Fechas, sede, participantes, tipo de montacargas, área, cargas, tarimas, EPP, responsable de seguridad, criterios de aprobación, refuerzo, reevaluación, autorización escrita y DC-3.
 
-## 15. Impacto esperado
+## 15. Referencias y control de fuentes
 
-| Cambio observable | Evidencia | Indicador | Responsable |
-|---|---|---|---|
-| Inspecciones consistentes | Checklist y cotejo | Sin omisiones críticas | Seguridad |
-| Maniobras seguras | Evaluación práctica | Cumplimiento de criterios | Supervisor |
-| Mejor reporte de riesgos | Reportes y recomendaciones | Condiciones atendidas | Empresa |
+| Referencia | Uso |
+|---|---|
+| EC0288 | Competencias y criterios técnicos de operación segura de montacargas |
+| NOM-006-STPS-2023 | Condiciones de seguridad y operación aplicables a montacargas |
+| Procedimientos internos | Reglas de circulación, inspección, autorización y respuesta de la organización participante |
+| Instrumentos del curso | Checklist, evaluación teórica, lista de cotejo práctica y evidencias |
 
-## 16. Referencias normativas y control de fuentes
+La organización participante debe validar la versión normativa aplicable, los procedimientos internos y los requisitos vigentes para DC-3 antes de usar el documento como base operativa.
 
-EC0288, NOM-006-STPS-2023 y procedimientos internos autorizados. La empresa debe validar la versión normativa aplicable y los requisitos vigentes para DC-3.
+## 16. Jornada y Cronograma
 
-## 17. Puerta de aprobación y QA
+| Jornada | Actividades | Duración programada |
+|---|---|---:|
+| Jornada única | Módulos 1 a 8, bloque integrador, evaluación teórica y práctica individual | 8 horas |
+| **Total** | Capacitación, práctica, evaluación y retroalimentación | **8 horas programadas** |
 
-- [ ] Norma y referencias validadas.
-- [ ] Equipo, área, EPP y responsable confirmados.
-- [ ] Módulos, duración y evaluaciones revisados.
-- [ ] Entregables y criterios de DC-3 acordados.
-- [ ] Propuesta aprobada por la organización participante.
+## 17. Revisión, aprobación y control de calidad
+
+### Decisión requerida de la organización participante
+
+- [ ] Aprobar el alcance y el objetivo del curso.
+- [ ] Confirmar equipo, área, participantes, EPP y responsable de seguridad.
+- [ ] Validar módulos, duración, evaluación y entregables.
+- [ ] Acordar criterios de refuerzo, reevaluación, autorización escrita y DC-3, si aplica.
+
+### Puerta formal de aprobación
+
+| Decisión | Evidencia | Estado |
+|---|---|---|
+| Alcance, módulos y duración | Confirmación escrita de la organización participante | A acordar |
+| Equipo, área y condiciones de seguridad | Validación del responsable de seguridad | A acordar |
+| Evaluación y evidencias | Instrumentos revisados y aceptados | A acordar |
+| DC-3 y autorización operativa | Confirmación del proceso aplicable | A acordar |
+
+Antes de programar, la organización participante y el instructor confirman por escrito el alcance, modalidad, cupo, módulos, duración, fechas, equipo, área, EPP, entregables y condiciones de seguridad. Si falta una definición crítica, se conserva como **A acordar** y no se presenta como aprobada.
+
+Antes de entregar, se revisa que la suma de horas coincida con los módulos, que las referencias normativas sean consistentes y que los instrumentos de evaluación correspondan al temario. El cierre distingue tres resultados: **entorno y equipo verificados**, **participante evaluado** y **evidencias aceptadas por el responsable de seguridad**.
+
+**Siguiente paso:** en la sesión inicial se revisan las condiciones de operación, se confirma el equipo disponible y se acuerda qué evidencia permitirá aceptar el piloto de capacitación.
