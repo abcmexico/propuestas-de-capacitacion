@@ -19,11 +19,7 @@ Público objetivo: Operación, supervisión, mandos medios, gerencia y direcció
 
 ## Propuesta de valor
 
-La organización contará con una forma común de pasar de un problema observable a una solución verificable, reduciendo decisiones basadas únicamente en intuición o urgencia. El curso combina definición precisa, análisis de causa raíz, evaluación de alternativas, plan de acción y verificación de efectividad.
-
-Las personas participantes trabajan sobre un caso real o autorizado y producen evidencias que facilitan la conversación entre operación, calidad, mantenimiento, ingeniería y dirección: problema delimitado, datos, causas, alternativas, decisión, plan, verificación y estandarización.
-
-Para que el resultado sea útil, la organización participante debe aportar un problema autorizado, datos disponibles, participantes con conocimiento del proceso y tiempo para desarrollar el caso. AMEF/FMEA se aborda solo a nivel básico; MSA, estadística avanzada y AMEF avanzado quedan fuera de este curso.
+El curso establece una ruta común para pasar de un problema observable a una solución verificable. El equipo define el alcance, comprueba causas, compara alternativas, prepara un plan y mide la efectividad mediante un caso autorizado. Así, operación, calidad, mantenimiento, ingeniería y dirección pueden conversar con evidencias y reducir decisiones basadas solo en intuición o urgencia.
 
 ## Temario
 
@@ -56,13 +52,7 @@ Para que el resultado sea útil, la organización participante debe aportar un p
 
 ## Diferenciador
 
-El curso cambia la forma de resolver problemas: el equipo deja de saltar directamente a una acción y aprende a comprobar qué está ocurriendo, qué causa puede explicarlo, qué alternativa conviene y cómo sabrá si la solución funcionó.
-
-El enfoque combina la secuencia de definición, análisis, decisión, implementación y control con herramientas de 5W2H, 5 Porqués, Ishikawa, Pareto, hojas de verificación, matriz de decisión y una introducción a A3/8D. Tiene sentido para problemas operativos, de calidad, servicio, mantenimiento o proceso que requieren colaboración y seguimiento.
-
-El cambio se observa en un caso documentado con causa verificada, acciones responsables, fechas, indicadores y evidencia de efectividad.
-
-*De reaccionar ante síntomas a resolver causas, verificar resultados y evitar que el problema vuelva a ocurrir.*
+El diferenciador es obligar a recorrer la secuencia completa antes de actuar: definir, analizar, decidir, implementar y verificar. Las herramientas 5W2H, 5 Porqués, Ishikawa, Pareto, hojas de verificación, matriz de decisión y una introducción a AMEF/A3/8D se integran en un caso con responsables, fechas, indicadores y evidencia de efectividad.
 
 ## Sobre el instructor
 
