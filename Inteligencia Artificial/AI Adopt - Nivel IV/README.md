@@ -1,7 +1,5 @@
 # **PROPUESTA DE CAPACITACIÓN: AI Adopt Nivel 4 — Gobernanza práctica de IA**
 
-**Versión editorial:** 2.1
-
 Cliente: Organización participante / por definir  
 Ubicación: Por definir  
 Fecha: Por definir  
@@ -14,7 +12,7 @@ Las organizaciones están incorporando inteligencia artificial en procesos, prod
 
 Se propone un curso empresarial de 12 horas para convertir conversaciones organizacionales en productos prácticos de gobernanza: un RACI humano–IA, un diseño de comité, un borrador de política, una matriz de autonomía y supervisión, un registro inicial de riesgos y controles, y un plan de implementación y seguimiento.
 
-La propuesta se basa en la referencia controlada del agente `agentes/gobernanza-ia`, sus skills consultivas de diagnóstico, entrevista, límites, política y revisión, y las plantillas institucionales cliente. Los productos generados durante el curso son borradores sujetos a validación y aprobación de la organización.
+La propuesta aborda la construcción participativa de criterios, roles y controles para el uso responsable de IA. Los productos generados durante el curso son borradores sujetos a validación y aprobación de la organización participante.
 
 ## **Propuesta de Valor**
 
@@ -72,7 +70,7 @@ El avance se observa cuando existe una matriz RACI que diferencia responsabilida
 | Público objetivo | Comité de IA, líderes, procesos, transformación, datos, tecnología, riesgos, cumplimiento, privacidad y seguridad |
 | Cupo por grupo | Por definir |
 | Lugar o plataforma | Por definir |
-| Jornadas | Tres sesiones de 4 horas o modalidad equivalente, según condiciones del cliente |
+| Jornadas | Tres sesiones de 4 horas o modalidad equivalente, según condiciones de la organización participante |
 | Instructor | Ernesto Flores García |
 | Referencia | ISO/IEC 42001:2023, NIST AI RMF 1.0 y Regulation (EU) 2024/1689, como referencias de contraste |
 | Entregables | RACI, comité, política borrador, matriz de autonomía, riesgos y controles, mapa de usos, plan, skills y registro de A acordar |
@@ -93,7 +91,7 @@ Al finalizar el curso, la persona participante podrá estructurar una propuesta 
 - Diferenciar requisitos, recomendaciones y buenas prácticas de las referencias consultadas.
 - Preparar un plan inicial de implementación, seguimiento y aprobación.
 
-# **5. Temario y Distribución de Tiempos**
+# **5. Arquitectura modular y distribución de tiempos**
 
 | Módulo | Tema | Objetivo del módulo | Actividad de aprendizaje | Evidencia | Duración |
 | :---- | :---- | :---- | :---- | :---- | :---- |
@@ -109,7 +107,7 @@ Al finalizar el curso, la persona participante podrá estructurar una propuesta 
 
 # **6. Metodología de Impartición**
 
-El curso se desarrollará mediante entrevistas organizacionales, explicación breve, discusión de casos, talleres de construcción, revisión entre pares, retroalimentación y consolidación de entregables. Las skills consultivas de diagnóstico, entrevista de riesgos, asesoría de límites, construcción de política y revisión de gobernanza se utilizarán como guías de trabajo, no como sustitutos de la aprobación institucional.
+El curso se desarrollará mediante entrevistas organizacionales, explicación breve, discusión de casos, talleres de construcción, revisión entre pares, retroalimentación y consolidación de entregables. Estas actividades no sustituyen la aprobación institucional de la organización participante.
 
 ## **Secuencia de la Sesión**
 
@@ -121,7 +119,15 @@ El curso se desarrollará mediante entrevistas organizacionales, explicación br
 6. Integración del plan de implementación, seguimiento y A acordar.
 7. Presentación, retroalimentación y definición de aprobaciones requeridas.
 
-# **7. Evaluación y Transferencia al Puesto**
+# **7. Productos, evidencias y transferencia**
+
+| Producto | Uso posterior | Evidencia | Aprobador |
+| :---- | :---- | :---- | :---- |
+| Mapa de usos y riesgos | Priorización de casos de IA | Mapa revisado | Organización participante |
+| Matriz de autonomía y supervisión | Definición de límites y controles | Matriz aplicada a un caso | Responsable del área |
+| Borrador de política, RACI y plan de seguimiento | Continuidad de la gobernanza | Documentos revisados | Organización participante |
+
+# **8. Evaluación y Transferencia al Puesto**
 
 - Evaluación diagnóstica: entrevista inicial sobre experiencia, proceso y uso de IA.
 - Evaluación formativa: participación en entrevistas, análisis, matrices y ejercicios.
@@ -134,7 +140,15 @@ El curso se desarrollará mediante entrevistas organizacionales, explicación br
 
 Los entregables son borradores de trabajo. No constituyen una política aprobada, certificación, evaluación formal de cumplimiento ni autorización de implementación.
 
-# **8. Materiales y Recursos**
+# **9. Impacto esperado**
+
+| Impacto | Cambio observable | Evidencia | Indicador sugerido |
+| :---- | :---- | :---- | :---- |
+| Decisiones más responsables | Los usos de IA tienen límites, responsables y puntos de supervisión | Mapa de usos y matriz de autonomía | Casos priorizados con responsable |
+| Mayor control organizacional | La organización cuenta con reglas y mecanismos de escalamiento | Borrador de política y RACI | Controles documentados y revisados |
+| Continuidad | El equipo define seguimiento y próximos pasos | Plan de implementación y seguimiento | Responsables y fechas acordados |
+
+# **10. Materiales y Recursos**
 
 ## **Materiales Proporcionados por el Proveedor**
 
@@ -151,17 +165,17 @@ Los entregables son borradores de trabajo. No constituyen una política aprobada
 - Casos anonimizados o autorizados, sin datos restringidos innecesarios.
 - Responsable de coordinación y, cuando sea posible, representantes de riesgos, privacidad, seguridad y legal.
 
-# **9. Requerimientos para la Empresa Cliente**
+# **11. Requerimientos para la organización participante**
 
 | Requerimiento | Responsable | Especificación |
 | :---- | :---- | :---- |
-| Espacio o plataforma | Cliente | Condiciones para trabajo colaborativo y revisión de documentos |
+| Espacio o plataforma | Organización participante | Condiciones para trabajo colaborativo y revisión de documentos |
 | Equipo y materiales | Cliente / Proveedor | Equipo, conexión y acceso a documentos autorizados |
-| Información o casos | Cliente | Procesos, usos y decisiones con clasificación adecuada |
-| Participantes | Cliente | Perfiles con responsabilidad o conocimiento del proceso |
+| Información o casos | Organización participante | Procesos, usos y decisiones con clasificación adecuada |
+| Participantes | Organización participante | Perfiles con responsabilidad o conocimiento del proceso |
 | Coordinación logística | Cliente / Proveedor | Fechas, horarios, acceso y canal de validación |
 
-# **10. Alcance, Exclusiones y Condiciones**
+# **12. Alcance, Exclusiones y Condiciones**
 
 ## **Incluye**
 
@@ -178,7 +192,7 @@ Los entregables son borradores de trabajo. No constituyen una política aprobada
 - Implementación técnica, compra de herramientas o configuración de sistemas.
 - Aprobación de políticas, comité, usos o excepciones en nombre del cliente.
 - Auditoría especializada de privacidad, ciberseguridad, sesgo o impacto.
-- Viáticos, que quedan a acordar con el cliente.
+- Viáticos, si aplican, se acordarán con la organización participante.
 
 ## **Condiciones**
 
@@ -187,24 +201,34 @@ Los entregables son borradores de trabajo. No constituyen una política aprobada
 - Las referencias normativas se actualizarán y revisarán según jurisdicción y caso.
 - La continuidad posterior requiere responsables internos y aprobación institucional.
 
-# **11. Roles y Responsabilidades**
+# **13. Roles y Responsabilidades**
 
 | Parte | Responsabilidades |
 | :---- | :---- |
-| cliente | Relación comercial, coordinación, logística y administración de entregables |
+| Organización participante | Coordinación, logística y validación de entregables |
 | Ernesto Flores García | Diseño técnico, preparación, impartición, evaluación y retroalimentación |
-| Cliente | Convocatoria, información autorizada, coordinación y validación interna |
+| Organización participante | Convocatoria, información autorizada, coordinación y validación |
 | Participantes | Asistencia, participación, actividades, revisión y aplicación de lo aprendido |
 
-# **12. Supuestos y Condiciones de Ejecución**
+# **14. Supuestos, A acordar, límites y aprobaciones**
 
 - Los responsables reales y las autoridades de aprobación se confirmarán mediante entrevistas.
 - Los casos deberán estar anonimizados o autorizados para uso didáctico.
 - La IA se tratará como apoyo; la responsabilidad de decisiones y resultados permanecerá en personas y estructuras organizacionales aprobadas.
 - Los asuntos legales, de datos personales, seguridad, alto impacto y cumplimiento se escalarán.
-- Todo producto queda como borrador hasta completar revisión humana, QA y aprobación correspondiente.
+- Los productos generados durante el curso se entregan como propuestas de trabajo sujetas a revisión y aprobación de la organización participante.
 
-# **13. Jornada y Cronograma**
+# **15. Referencias y control de fuentes**
+
+| Referencia | Uso en la propuesta |
+|---|---|
+| Programa y temario del curso | Contenidos, duración, módulos y productos de aprendizaje |
+| Fuentes técnicas, institucionales y normativas autorizadas | Conceptos, prácticas y criterios de gobernanza responsable |
+| Casos, documentos y datos de la organización participante | Ejercicios, contextualización y transferencia |
+
+Los supuestos y aspectos pendientes de definición se distinguirán de la información confirmada. Las fuentes y materiales proporcionados por la organización participante se utilizarán únicamente con su autorización.
+
+# **16. Jornada y Cronograma**
 
 | Jornada | Actividades | Duración |
 | :---- | :---- | :---- |
@@ -229,11 +253,11 @@ Los entregables son borradores de trabajo. No constituyen una política aprobada
 | Decisiones más responsables | Usos dispersos y criterios heterogéneos | Casos priorizados con límites y responsables | Mapa de usos y matriz de autonomía | Casos con responsable y punto de supervisión |
 | Mayor control organizacional | Reglas informales | Controles, trazabilidad y escalamiento definidos | Borrador de política y RACI humano–IA | Controles documentados y revisados |
 
-## **Puerta formal de aprobación del cliente**
+# **17. Revisión y aprobación**
 
 | Decisión | Evidencia |
 | :---- | :---- |
 | Alcance, módulos y duración | Aprobación de la propuesta |
 | Modalidad, fechas y participantes | Confirmación logística |
-| HTML | Versión aprobada |
-| PPTX editable | Entrega aceptada |
+| Productos, alcance y criterios de aceptación | Confirmación de la organización participante |
+| Modalidad, fechas y participantes | Confirmación logística |
