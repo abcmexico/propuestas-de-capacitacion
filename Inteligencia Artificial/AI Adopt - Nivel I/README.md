@@ -216,7 +216,21 @@ Exposición breve, diálogo guiado, demostración, práctica individual, anális
 - Instrumentos, ponderaciones y calificación mínima se diseñarán después de aprobar alcance.
 - No se usarán datos sensibles sin autorización explícita.
 
-# **13. Jornada y Cronograma**
+# **14. Supuestos, A acordar, límites y aprobaciones**
+
+- Modalidad, calendario, cupo, herramientas y caso práctico: **A acordar**.
+- El uso de información de la organización participante requiere autorización previa.
+- La propuesta es formativa; no certifica cumplimiento ni implementa sistemas.
+
+# **15. Referencias y control de fuentes**
+
+| Fuente | Uso en la propuesta | Estado |
+| :---- | :---- | :---- |
+| Especificación maestra del curso | Temario, horas y productos | Por validar |
+| Fuentes institucionales y técnicas autorizadas | Conceptos, riesgos y prácticas | Por validar |
+| Información y casos de la organización participante | Contextualización y transferencia | A acordar |
+
+# **16. Jornada y Cronograma**
 
 | Jornada | Actividades | Duración |
 | :---- | :---- | :---- |
@@ -246,7 +260,7 @@ La referencia principal es la especificación maestra y las fuentes instituciona
 
 Las afirmaciones sobre adopción, liderazgo y uso seguro deben clasificarse como confirmadas, inferidas, recomendadas o A acordar antes de la aprobación institucional.
 
-## **Puerta de aprobación y QA**
+# **17. Revisión, aprobación y control de calidad**
 
 - [ ] Módulos y horas coinciden con la especificación maestra.
 - [ ] Impactos tienen evidencia e indicador.
