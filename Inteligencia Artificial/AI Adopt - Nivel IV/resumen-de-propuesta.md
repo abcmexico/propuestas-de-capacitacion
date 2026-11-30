@@ -3,67 +3,65 @@
 | Campo | Información |
 | --- | --- |
 | Experto | Ernesto Flores García |
-| Horas y sesiones | 12 h efectivas |
-| Modalidad | Por coordinar |
-| Número de participantes | Sujeto a confirmación según la dinámica y las condiciones del curso |
+| Horas y sesiones | 12 horas efectivas de capacitación |
+| Modalidad | Presencial o virtual síncrona |
+| Número de participantes | Por definir |
 
 ## AI Adopt Nivel 4 — Gobernanza práctica de IA
 
-Prepara al equipo para decidir qué usos de IA admitir, con qué controles y quién revisa cada decisión. El curso entrega borradores que la organización puede llevar a sus instancias de revisión.
+Las organizaciones están incorporando inteligencia artificial en procesos, productos y decisiones, pero con frecuencia todavía no han definido quién responde por los resultados, qué usos requieren autorización, cómo debe funcionar un comité de IA o qué controles deben mantenerse antes de escalar una iniciativa.
 
 ## Reto a cubrir
 
-La organización hipotética evalúa IA para resumir procedimientos internos, preparar respuestas a clientes y priorizar candidaturas. Necesita responsabilidades y criterios comunes para supervisar usos con efectos distintos, resolver excepciones y conservar evidencia de cada decisión.
+La situación de partida es la organización experimenta o utiliza IA en procesos y decisiones. La brecha principal es no existe todavía un marco común de responsabilidades, límites, supervisión y escalamiento. Si no se interviene, los usos pueden crecer de forma fragmentada, con decisiones ambiguas y trazabilidad insuficiente. El curso trabaja sobre Contar con roles, controles, criterios de aprobación y mecanismos de seguimiento.
 
-Público objetivo: Directivos y responsables de procesos, transformación, tecnología, datos, recursos humanos, riesgos, cumplimiento, privacidad y seguridad. El curso es pertinente para organizaciones con varios usos en evaluación, piloto u operación que necesitan acordar reglas comunes y pueden reunir a las áreas que intervienen en las decisiones. El contexto específico se validará al inicio.
+Público objetivo: Comité de IA, líderes, procesos, transformación, datos, tecnología, riesgos, cumplimiento, privacidad y seguridad
 
 ## Propuesta de valor
 
-Una organización que evalúa usos de IA en operaciones, atención a clientes y recursos humanos necesita decidir con criterios comunes qué puede avanzar y qué exige una revisión adicional. El curso deja un conjunto de borradores coherentes para que las áreas responsables puedan revisar cada uso con el mismo nivel de información y priorizar las decisiones que requieren atención.
+Si la organización desarrolla capacidad de gobernanza práctica, podrá avanzar de usos dispersos y responsabilidades ambiguas a decisiones supervisadas y trazables mediante un RACI humano–IA, reglas de autonomía, controles y un plan de seguimiento, sujeto a la participación de las áreas responsables y a la aprobación institucional.
 
-Las entrevistas guiadas y los ejercicios sobre una misma cartera permiten vincular la política propuesta con el proceso que la necesita. Cuando un área eleve un caso, tendrá una ficha con el propósito del uso, los datos, el riesgo, el control propuesto y la instancia que debe revisarlo. Esto facilita detectar decisiones sin responsable y distinguir los usos que pueden evaluarse con los controles disponibles de los que requieren una pausa o un análisis especializado.
+La IA ya está entrando en las organizaciones. La decisión directiva no es si habrá uso de IA, sino si ese uso crecerá con claridad de responsabilidades, límites y control, o de forma fragmentada y difícil de supervisar.
 
-Para transferir el trabajo, la organización debe designar interlocutores de los procesos y áreas de control, aportar casos autorizados o anonimizados y acordar un canal para validar los borradores con dirección. La prueba interna usa datos ficticios.
+Este curso convierte esa preocupación en una agenda ejecutiva: qué usos priorizar, qué riesgos aceptar o escalar, quién decide, qué debe revisar una persona y qué condiciones deben cumplirse antes de avanzar. En 12 horas, las áreas de negocio, tecnología, datos, riesgos, privacidad y seguridad trabajan sobre un mismo proceso y construyen un lenguaje común para gobernarlo.
 
 ## Temario
 
 | MÓDULO | QUÉ PODRÁ HACER EL PARTICIPANTE | HORAS |
 | --- | --- | ---: |
-| RACI para trabajo humano–IA | Asignar responsables y aprobadores humanos y registrar el apoyo de IA en cada decisión. | 1 h |
-| Creación del comité de IA | Proponer mandato, reglas de decisión y escalamiento para el comité. | 1 h |
-| Creación de la política de IA | Redactar reglas de uso y criterios para resolver excepciones. | 1 h |
-| Responsabilidad sobre lo que genera la IA | Documentar la revisión humana de un resultado y justificar si lo acepta, corrige, rechaza o escala. | 1 h |
-| Mapa de usos de IA, procesos y riesgos | Registrar propósito, proceso, datos, impacto y riesgo de cada uso de la cartera. | 2 h |
-| Niveles de autonomía, supervisión y controles | Definir límites de autonomía, controles, revisión humana y condiciones de pausa. | 2 h |
-| Datos, privacidad, seguridad y cumplimiento | Identificar controles sobre los datos y documentar asuntos que requieren validación especializada. | 2 h |
-| Implementación y seguimiento de la gobernanza | Integrar los borradores y proponer actividades, indicadores y puntos de decisión para su revisión interna. | 2 h |
-| **TOTAL** |  | **12 h efectivas** |
-
-Los descansos se programan como tiempo adicional a las horas efectivas, conforme a la coordinación con la organización participante.
+| 1. RACI para trabajo humano–IA | Asignar responsabilidad humana y apoyo automatizado | 1 h |
+| 2. Creación del comité de IA | Definir propósito, integrantes y atribuciones propuestas | 1 h |
+| 3. Creación de la política de IA | Traducir principios y riesgos en reglas de uso | 1 h |
+| 4. Responsabilidad sobre resultados generados por IA | Establecer revisión, evidencia y aprobación humana | 1 h |
+| 5. Mapa de usos de IA, procesos y riesgos | Identificar oportunidades, impactos y riesgos | 2 h |
+| 6. Niveles de autonomía, supervisión y controles | Definir puntos de intervención y escalamiento | 2 h |
+| 7. Datos, privacidad, seguridad y cumplimiento | Reconocer restricciones y asuntos que requieren especialistas | 2 h |
+| 8. Implementación y seguimiento de la gobernanza | Integrar productos en una ruta de validación | 2 h |
+| TOTAL |  | 12 h / 720 min |
 
 ## Cómo se vive el programa
 
-1. Encuadre y mapeo de usos de IA, procesos, datos y riesgos.
-2. Asignación de responsabilidades, aprobadores y reglas de escalamiento.
-3. Diseño de política, comité, controles y niveles de autonomía.
-4. Simulación de decisiones sobre usos con consecuencias distintas.
-5. Integración de borradores, seguimiento, evaluación y retroalimentación.
+1. Encuadre y diagnóstico del reto.
+2. Explicación y demostración de herramientas.
+3. Práctica guiada con el caso del programa.
+4. Integración de evidencias, evaluación y retroalimentación.
+5. Definición de transferencia y siguientes pasos.
 
 ## Resultados medibles
 
-- Proponer responsables humanos, reglas de decisión del comité y una política de uso con criterios de excepción.
-- Documentar los usos de la cartera, sus riesgos, los niveles de autonomía y las condiciones para revisar, pausar o escalar.
-- Justificar la decisión sobre un resultado generado por IA e integrar los borradores en un plan de seguimiento y validación interna.
+- Mapa de usos y riesgos: Priorización de casos de IA
+- Matriz de autonomía y supervisión: Definición de límites y controles
+- Borrador de política, RACI y plan de seguimiento: Continuidad de la gobernanza
 
 ## Diferenciador
 
-En el Nivel 4, el equipo practica cómo llevar una decisión sobre IA desde el área que propone el uso hasta la instancia que lo revisa. El taller introductorio explora dónde conviene usar IA y qué límites iniciales requiere un caso. Este nivel pone a trabajar responsabilidades, política y comité sobre una cartera que reúne decisiones con distintas consecuencias.
+La organización necesita aprovechar la IA sin delegar indebidamente decisiones, responsabilidades o controles. Cuando no existe una conversación común entre negocio, tecnología, datos, riesgos, privacidad y seguridad, los usos se dispersan, las aprobaciones son ambiguas y los resultados generados por IA pueden utilizarse sin trazabilidad suficiente.
 
-En el ejercicio, el equipo puede permitir un borrador de respuesta a clientes sujeto a revisión humana y mantener en pausa la priorización de candidaturas mientras se revisan los riesgos, los datos y la autoridad para decidir. Simula una reunión de comité, documenta el motivo de cada decisión, identifica la evidencia que permitiría revisarla y conserva el nombre del rol que debe intervenir. Así puede probar si la regla escrita sirve cuando dos áreas necesitan actuar sobre el mismo caso.
+Los participantes disponen de un lenguaje y un conjunto inicial de artefactos para decidir qué usos de IA pueden explorarse, quién debe aprobarlos, qué supervisión es necesaria, qué información puede utilizarse y cuándo debe escalarse una situación.
 
-Al cierre, el instructor puede seguir una decisión desde el mapa de usos hasta la minuta, el responsable humano y la condición de seguimiento. El equipo conserva cuatro guías reutilizables para repetir el ejercicio con otros usos, una vez que la organización autorice la información y designe a quienes deben validar las decisiones.
+Esta propuesta es adecuada cuando la organización está explorando o ampliando usos de IA y necesita ordenar responsabilidades, decisiones, controles y próximos pasos. Para aprovecharla, necesita aportar participantes con conocimiento de procesos y casos anonimizados o autorizados.
 
-***Cada uso de IA queda ligado a una decisión humana, un control y una evidencia que puede revisarse.***
+No es la opción adecuada cuando se requiere una auditoría formal, una opinión legal, una certificación, una implementación técnica o la aprobación inmediata de una política institucional.
 
 ## Sobre el instructor
 
