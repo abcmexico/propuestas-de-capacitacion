@@ -1,6 +1,5 @@
-# PROPUESTA DE CAPACITACIÓN: Solución estructurada de problemas
+# Solución estructurada de problemas
 
-Cliente: [NOMBRE DEL CLIENTE] · [Área o unidad de negocio]  
 Modalidad: Por confirmar  
 Duración: 16 horas efectivas  
 Instructor: Ernesto Flores García  
@@ -67,15 +66,15 @@ Al finalizar, la persona participante podrá analizar y resolver un problema ope
 
 | Módulo | Contenido | Evidencia | Duración |
 | :--- | :--- | :--- | ---: |
-| 1 | Fundamentos, mentalidad analítica, PDCA, DMAIC y 8D/A3 como marcos | Diagnóstico y mapa del problema | 90 min |
-| 2 | Definición del problema, 5W2H, alcance y síntoma vs. causa | Declaración del problema | 120 min |
-| 3 | Causa raíz: 5 Porqués, Ishikawa, Pareto y hojas de verificación | Análisis de causas | 180 min |
-| 4 | Datos y verificación de causa | Matriz de evidencia y causa verificada | 90 min |
-| 5 | Generación y evaluación de soluciones: brainstorming, SCAMPER, impacto-esfuerzo y matriz de decisión | Alternativa seleccionada | 150 min |
-| 6 | AMEF/FMEA básico: modo de falla, efecto, causa y controles | Mini-AMEF de la solución | 90 min |
-| 7 | Plan SMART, piloto, responsables, recursos e implementación | Plan de acción | 120 min |
-| 8 | Medición, efectividad, estandarización, prevención de recurrencia y cierre | Caso completo y presentación ejecutiva | 120 min |
-| **TOTAL** |  |  | **960 min / 16 h** |
+| 1 | Fundamentos, mentalidad analítica, PDCA, DMAIC y 8D/A3 como marcos | Diagnóstico y mapa del problema | 1.5 h |
+| 2 | Definición del problema, 5W2H, alcance y síntoma vs. causa | Declaración del problema | 2 h |
+| 3 | Causa raíz: 5 Porqués, Ishikawa, Pareto y hojas de verificación | Análisis de causas | 3 h |
+| 4 | Datos y verificación de causa | Matriz de evidencia y causa verificada | 1.5 h |
+| 5 | Generación y evaluación de soluciones: brainstorming, SCAMPER, impacto-esfuerzo y matriz de decisión | Alternativa seleccionada | 2.5 h |
+| 6 | AMEF/FMEA básico: modo de falla, efecto, causa y controles | Mini-AMEF de la solución | 1.5 h |
+| 7 | Plan SMART, piloto, responsables, recursos e implementación | Plan de acción | 2 h |
+| 8 | Medición, efectividad, estandarización, prevención de recurrencia y cierre | Caso completo y presentación ejecutiva | 2 h |
+| **TOTAL** |  |  | **16 h** |
 
 # 6. Metodología de Impartición
 
@@ -124,10 +123,19 @@ Quedan por confirmar cliente, proceso, caso, modalidad, sede, cupo, fechas, dato
 
 # 15. Referencias y Control de Fuentes
 
-- Grupo Capacitador, “Curso Solución de Problemas”: objetivo basado en metodología 8D, herramientas de apoyo, público para líderes y ejecutivos, modalidades de 8 y 16 horas y temario de definición, causa raíz, soluciones, implementación y estandarización.
-- SPC Consulting Group, “Workshop: Análisis de causa raíz”: revisión documental, selección del problema, taller práctico RCA, plan de acción correctiva y seguimiento.
-- SPC Consulting Group, material de 8D/A3: verificación de causa raíz, acciones correctivas permanentes, medición, prevención de recurrencia, plan de control y reconocimiento del equipo.
-- Referencias consultadas: [Grupo Capacitador](https://www.grupocapacitador.com.mx/cursos/5s-master-certification-path-de-la-operaci%C3%B3n-al-liderazgo/solucion-de-problemas/), [SPC Workshop RCA](https://spcgroup.com.mx/producto/workshop-analisis-causa-raiz/), [SPC 8D](https://spcgroup.com.mx/incompany-spc/).
+| Metodología o herramienta | Aplicación en el curso |
+|---|---|
+| Core Tools | Marco de calidad que integra APQP, PPAP, AMEF/FMEA, MSA y SPC. En este curso se aborda AMEF/FMEA solo a nivel introductorio. |
+| AMEF/FMEA | Identificación de modos de falla, efectos, causas y controles para reconocer riesgos de la solución propuesta. |
+| 8D | Estructura para contener el problema, analizar la causa raíz, definir acciones correctivas y prevenir la recurrencia. |
+| A3 | Formato de síntesis para documentar contexto, problema, análisis, contramedidas, seguimiento y aprendizaje. |
+| PDCA | Ciclo de planificación, ejecución, comprobación y ajuste utilizado para verificar la efectividad de las acciones. |
+| DMAIC | Marco de mejora estructurada para definir, medir, analizar, mejorar y controlar cuando el problema requiere una ruta más amplia. |
+| 5W2H | Herramienta para precisar qué, por qué, dónde, cuándo, quién, cómo y cuánto en la definición y el plan de acción. |
+| Ishikawa | Diagrama para organizar hipótesis de causa y orientar la comprobación de la causa raíz. |
+| Pareto | Priorización de categorías o causas con mayor contribución observable al problema. |
+
+Estas metodologías se utilizan como marcos de trabajo y herramientas didácticas. Su inclusión no implica certificación, acreditación ni sustitución de los procedimientos y criterios técnicos que la organización deba aprobar.
 
 # 16. Jornada y Cronograma
 
