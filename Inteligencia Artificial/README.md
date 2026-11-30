@@ -1,4 +1,4 @@
-# Propuesta general: Inteligencia Artificial
+# Propuesta de cursos/rutas de aprendizaje para dirigir IA en vez de usar IA
 
 ## De la exploración al análisis y la adopción responsable
 
