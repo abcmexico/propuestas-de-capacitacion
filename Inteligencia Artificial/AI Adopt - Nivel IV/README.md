@@ -64,7 +64,7 @@ El avance se observa cuando existe una matriz RACI que diferencia responsabilida
 | Parámetro | Especificación |
 | :---- | :---- |
 | Curso | AI Adopt Nivel 4 — Gobernanza práctica de IA |
-| Cliente | Organización participante / por definir |
+| Organización participante | Por definir |
 | Modalidad | Presencial o virtual síncrona |
 | Duración total | 12 horas efectivas de capacitación |
 | Público objetivo | Comité de IA, líderes, procesos, transformación, datos, tecnología, riesgos, cumplimiento, privacidad y seguridad |
