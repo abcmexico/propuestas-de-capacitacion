@@ -9,7 +9,7 @@ Versión: 0.1 — borrador para revisión
 
 # **1. Resumen Ejecutivo**
 
-AI Adopt — Nivel 2 desarrolla comunicación clara, coordinación y uso de IA en tareas reales del puesto. La presentación fuente define 12 horas: 4 horas de factor humano y 8 horas de inteligencia artificial. El producto central es una skill funcionando por puesto, acompañada por un kit de usos diarios, una biblioteca de instrucciones y un compromiso de uso diario.
+AI Adopt — Nivel 2 desarrolla comunicación clara, coordinación y uso de IA en tareas reales del puesto. La propuesta contempla 12 horas: 4 horas de factor humano y 8 horas de inteligencia artificial. El producto central es una skill funcionando por puesto, acompañada por un kit de usos diarios, una biblioteca de instrucciones y un compromiso de uso diario.
 
 ## **Propuesta de Valor**
 
@@ -57,15 +57,15 @@ El avance se observa cuando se documentan usos diarios de IA, se prueba una skil
 | Parámetro | Especificación |
 | :---- | :---- |
 | Curso | AI Adopt — Nivel 2: Comunicar para dirigir + IA en tu puesto y skills |
-| Cliente | cliente |
-| Modalidad | Por acordar con cliente |
+| Organización participante | Por definir |
+| Modalidad | Por acordar con la organización participante |
 | Duración total | 12 horas: Factor Humano 4 h + IA 8 h |
 | Público objetivo | Líderes, responsables de procesos y profesionales de transformación, datos, tecnología, riesgos y cumplimiento |
 | Cupo por grupo | Por validar |
-| Lugar o plataforma | Por acordar con cliente |
+| Lugar o plataforma | Por acordar con la organización participante |
 | Jornadas | Por validar |
 | Instructor | Ernesto Flores García |
-| Referencia | Presentación AI Adopt + Factor Humano Inteligente; especificación maestra Nivel 2 |
+| Fuentes de referencia | Fuentes técnicas e institucionales acordadas |
 | Entregables | Kit de usos diarios, biblioteca de instrucciones, skill funcionando por puesto y compromiso de uso diario |
 
 # **4. Objetivos y Competencias**
@@ -135,7 +135,7 @@ Exposición breve, demostración, práctica individual, simulaciones de comunica
 | Herramientas y accesos | Cliente | Licencias autorizadas; no incluidas |
 | Información o casos | Cliente | Datos y documentos autorizados |
 | Participantes | Cliente | Perfil y cupo por validar |
-| Coordinación logística | cliente | Fechas, horarios y accesos por confirmar |
+| Coordinación logística | Organización participante | Fechas, horarios y accesos por confirmar |
 
 # **10. Alcance, Exclusiones y Condiciones**
 
@@ -162,14 +162,13 @@ Exposición breve, demostración, práctica individual, simulaciones de comunica
 | Parte | Responsabilidades |
 | :---- | :---- |
 | Ernesto Flores García / proveedor | Diseño, preparación, impartición y reporte de evidencias. |
-| cliente | Gestión comercial, coordinación y comunicación. |
+| Organización participante | Gestión, coordinación y comunicación. |
 | Organización participante | Convocatoria, contexto, accesos y casos autorizados. |
 | Participantes | Asistencia, prácticas, construcción de skill y aplicación. |
 
 # **12. Supuestos y Condiciones de Ejecución**
 
-- La duración de 12 horas proviene de la diapositiva 10 de la presentación fuente.
-- El ICP es una hipótesis validable; no se infiere comprador, sector o presupuesto.
+- La duración propuesta es de 12 horas: Factor Humano 4 h e IA 8 h.
 - La calidad de la skill, el instrumento de evaluación y la medición de horas requieren definición previa.
 - No se usarán datos sensibles sin autorización explícita.
 
@@ -181,18 +180,19 @@ Exposición breve, demostración, práctica individual, simulaciones de comunica
 | Por acordar | IA en el puesto y skills: módulos 5 a 10 | 8 h |
 | **TOTAL** | Capacitación, prácticas, skill, caso y cierre | **12 h** |
 
-## **A acordar de validación**
+## **Información y decisiones por acordar**
 
-1. Sector, tamaño, comprador, modalidad, cupo y herramientas autorizadas.
-2. Definición operativa y criterios de calidad de “skill”.
-3. Instrumentos, ponderaciones y criterio de aprobación.
-4. Casos, documentos y datos que podrán utilizarse.
+1. Modalidad, sesiones, cupo y calendario.
+2. Herramientas y licencias autorizadas.
+3. Definición operativa y criterios de calidad de la skill.
+4. Instrumentos y criterios de evaluación.
+5. Casos, documentos y datos que podrán utilizarse.
 
 ## **Arquitectura modular y distribución de tiempos**
 
 La progresión modular parte de una necesidad del puesto y continúa con comunicación, usos, instrucciones, construcción de una skill y transferencia.
 
-La especificación maestra controla 12 horas, 10 módulos y la distribución por bloques. El mismo desglose debe aparecer en todos los productos derivados.
+La propuesta contempla 12 horas y 10 módulos distribuidos en dos bloques. Cualquier cambio de alcance, duración o contenidos se acuerda antes de impartir el curso.
 
 ## **Productos, evidencias y transferencia**
 
@@ -213,7 +213,7 @@ Se deben confirmar herramientas, licencias, casos, datos, criterios de calidad y
 
 El cliente debe confirmar la decisión sobre alcance, modalidad, caso, herramientas, participantes y continuidad.
 
-Confirmar organización objetivo, modalidad, cupo, herramientas autorizadas, caso de trabajo, evaluación y autorización para HTML/PPTX.
+Confirmar organización participante, modalidad, cupo, herramientas autorizadas, caso de trabajo y criterios de evaluación.
 
 # **14. Impacto esperado**
 
@@ -224,16 +224,20 @@ Confirmar organización objetivo, modalidad, cupo, herramientas autorizadas, cas
 
 # **15. Referencias y control de fuentes**
 
-La referencia principal es la especificación maestra y las fuentes institucionales validadas.
+Las referencias serán las fuentes técnicas e institucionales acordadas con la organización participante. Los supuestos y elementos por acordar se distinguirán de la información confirmada.
 
-Las fuentes, supuestos y recomendaciones deben quedar registradas y separadas de los datos confirmados antes de aprobar la propuesta.
+# **16. Revisión y aprobación**
 
-# **16. Revisión, aprobación y control de calidad**
+Antes de programar, la organización participante y el consultor confirman por escrito el alcance, modalidad, cupo, módulos, duración, fechas, entregables e inversión.
 
-- [ ] Módulos, bloques y horas coinciden con la especificación maestra.
-- [ ] Impactos tienen evidencia e indicador.
-- [ ] No hay placeholders ni datos de cliente no confirmados.
-- [ ] HTML y PPTX se comparan contra la plantilla institucional.
+| Aspecto | Responsable | Evidencia | Estado |
+| :---- | :---- | :---- | :---- |
+| Alcance, modalidad, cupo y calendario | Organización participante y consultor | Confirmación escrita | A acordar |
+| Caso, documentos y datos autorizados | Responsable de la organización participante | Autorización correspondiente | A acordar |
+| Evaluación y productos del curso | Consultor y responsable del área | Criterios y productos acordados | A acordar |
+| Continuidad y responsables | Organización participante | Siguiente paso acordado | A acordar |
+
+Si falta una definición, se conserva abierta y no se presenta como aprobada.
 
 # **17. Resultados y transferencia**
 
@@ -250,6 +254,3 @@ Las fuentes, supuestos y recomendaciones deben quedar registradas y separadas de
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | Mejora del trabajo | Una tarea se ejecuta con una skill reutilizable | Skill probada y biblioteca | Uso no estandarizado | Usos documentados y repetibles | Responsable del puesto | Durante y después del curso |
 
-### Alineación de contenido v2.1
-
-La progresión parte de una necesidad del puesto y continúa con comunicación, identificación de usos, diseño de instrucciones, construcción de una skill y prueba de transferencia. Los productos son el kit de usos, la biblioteca y la skill; la evidencia es su prueba documentada. Quedan A acordar puesto, herramientas, licencias, cupo y validación. El límite es que no implementa integraciones ni garantiza ahorros. El cliente debe confirmar caso, participantes, modalidad y continuidad.
