@@ -280,7 +280,7 @@ Antes de programar, la organización participante y el consultor confirman por e
 
 Si falta una definición, se conserva abierta y no se presenta como aprobada.
 
-# **17. Resultados y transferencia**
+## **Resultados y transferencia**
 
 | Resultado | Qué demuestra | Qué no demuestra |
 | :---- | :---- | :---- |
