@@ -212,8 +212,7 @@ Exposición breve, diálogo guiado, demostración, práctica individual, anális
 
 - La duración propuesta es de 12 horas: Factor Humano 4 h e IA 8 h.
 - Modalidad, cupo, calendario y herramientas se definirán con cliente.
-- El segmento de organización y comprador se mantiene como hipótesis validable.
-- Instrumentos, ponderaciones y calificación mínima se diseñarán después de aprobar alcance.
+- Los instrumentos, criterios de evaluación y calificación mínima se acordarán después de confirmar el alcance.
 - No se usarán datos sensibles sin autorización explícita.
 
 # **14. Impacto esperado**
@@ -227,8 +226,8 @@ Exposición breve, diálogo guiado, demostración, práctica individual, anális
 
 | Fuente | Uso en la propuesta | Estado |
 | :---- | :---- | :---- |
-| Temario y alcance acordados | Temario, horas y productos | Por validar |
-| Fuentes institucionales y técnicas autorizadas | Conceptos, riesgos y prácticas | Por validar |
+| Temario y alcance acordados | Temario, horas y productos | A acordar |
+| Fuentes institucionales y técnicas autorizadas | Conceptos, riesgos y prácticas | A acordar |
 | Información y casos de la organización participante | Contextualización y transferencia | A acordar |
 
 # **16. Jornada y Cronograma**
@@ -239,14 +238,13 @@ Exposición breve, diálogo guiado, demostración, práctica individual, anális
 | Por definir | IA Esencial: módulos 5 a 9 | 8 h |
 | **TOTAL** | Capacitación, prácticas, caso y cierre | **12 h** |
 
-## **A acordar de validación**
+## **Información y decisiones por acordar**
 
-1. Selección del nombre comercial.
-2. Modalidad, sesiones y cupo.
-3. Herramientas y licencias autorizadas.
-4. Caso o proceso empresarial para la práctica.
-5. Instrumentos y criterios de evaluación.
-6. Presentación como módulo independiente o como Curso 1 del programa AI Adopt.
+1. Modalidad, sesiones, cupo y calendario.
+2. Herramientas y licencias autorizadas.
+3. Caso o proceso empresarial para la práctica.
+4. Instrumentos y criterios de evaluación.
+5. Documentos, datos y condiciones de uso autorizadas.
 
 # **17. Revisión y aprobación**
 
