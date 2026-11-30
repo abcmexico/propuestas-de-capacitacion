@@ -245,16 +245,22 @@ Confirmar organización objetivo, caso de proyecto, modalidad, cupo, herramienta
 
 # **15. Referencias y control de fuentes**
 
-La referencia principal es la especificación maestra del Nivel 3 y las fuentes institucionales autorizadas.
+Las referencias serán las fuentes técnicas e institucionales acordadas con la organización participante.
 
-Las fuentes consultadas, aprendizajes reutilizados, supuestos y A acordar deben registrarse por separado. No se presenta una capacidad de adopción como resultado garantizado sin línea base y validación.
+Las fuentes consultadas, supuestos y elementos por acordar deben distinguirse de la información confirmada. No se presenta una capacidad de adopción como resultado garantizado sin línea base y validación.
 
 # **16. Revisión, aprobación y control de calidad**
 
-- [ ] Módulos, bloques y horas coinciden con la especificación maestra.
-- [ ] Impactos tienen evidencia e indicador.
-- [ ] No hay placeholders ni datos de cliente no confirmados.
-- [ ] HTML y PPTX se comparan contra la plantilla institucional.
+Antes de programar, la organización participante y el consultor confirman por escrito el alcance, modalidad, cupo, módulos, duración, fechas, entregables e inversión. La organización participante valida el caso, los datos o documentos que autoriza compartir y las condiciones para realizar las actividades.
+
+| Aspecto | Responsable | Evidencia | Estado |
+| :---- | :---- | :---- | :---- |
+| Alcance, modalidad, cupo y calendario | Organización participante y consultor | Confirmación escrita | A acordar |
+| Caso, documentos y datos autorizados | Responsable de la organización participante | Autorización correspondiente | A acordar |
+| Evaluación y productos del curso | Consultor y responsable del área | Criterios y productos acordados | Por validar |
+| Continuidad y responsables | Organización participante | Siguiente paso acordado | A acordar |
+
+Si falta una definición, se conserva abierta y no se presenta como aprobada. El cierre distingue entre participante evaluado y continuidad aceptada por el responsable de la organización participante.
 
 # **17. Resultados y transferencia**
 
