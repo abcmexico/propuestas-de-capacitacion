@@ -288,10 +288,3 @@ Si falta una definición, se conserva abierta y no se presenta como aprobada. El
 
 La aprobación del cliente cubre alcance, modalidad, duración, participantes y calendario.
 
-### Alineación de contenido v2.1
-
-La progresión lleva de la situación de servicio al conocimiento del área, investigación con fuentes, diseño del proyecto, revisión humana y decisión de continuidad. Los productos son un proyecto de área y sus documentos de soporte; la evidencia es el proyecto revisado y la transferencia queda a cargo del responsable interno. El impacto esperado es un caso priorizado con responsable, indicador y siguiente paso. A acordar y límites deben aprobarse con el cliente antes de producir HTML o PPTX.
-
-### Referencias y control de fuentes
-
-Se utilizan la presentación AI Adopt + Factor Humano Inteligente, la especificación maestra del Nivel 3 y la plantilla institucional v2.1; las fuentes del cliente requieren autorización y trazabilidad.
