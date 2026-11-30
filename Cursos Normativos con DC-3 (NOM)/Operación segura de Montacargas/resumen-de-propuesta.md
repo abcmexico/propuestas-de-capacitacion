@@ -1,86 +1,61 @@
-# Resumen de propuesta
+# Ficha para expertos
 
-Este resumen acompaña la propuesta principal del curso y se adapta para consulta pública en GitHub.
+| Campo | Información |
+| --- | --- |
+| Experto | Ernesto Flores García |
+| Horas y sesiones | 8 horas efectivas en una sesión propuesta |
+| Modalidad | Presencial teórico-práctica |
+| Número de participantes | Sujeto a confirmación según equipo, área y supervisión disponible |
 
-## 1. Nombre del curso y promesa
+## 1. ¿Cómo se llama el programa y qué va a lograr el cliente?
 
-**Operación segura de montacargas**
+Operación segura de montacargas. La organización podrá preparar y evaluar a personas operadoras mediante una experiencia teórico-práctica que conecta inspección, capacidad, estabilidad, circulación, maniobras y respuesta ante condiciones inseguras.
 
-Convertir la preparación de una maniobra en un desempeño observable: inspeccionar, interpretar la capacidad, circular, mover cargas y detenerse ante una condición insegura.
+## 2. ¿Cuál es el reto del cliente?
 
-## 2. Necesidad que atiende
+Las organizaciones pueden tener criterios distintos para inspeccionar un montacargas, interpretar su capacidad, circular con peatones y decidir cuándo detener una maniobra. La necesidad es convertir esos controles en un desempeño observable y contar con evidencias para que el responsable interno defina autorización, refuerzo o reevaluación.
 
-Las organizaciones necesitan criterios comunes para inspeccionar el equipo, respetar sus límites, convivir con peatones y decidir cuándo detener la operación. Sin una práctica supervisada y una evaluación individual, la asistencia no demuestra que la persona pueda operar bajo las condiciones definidas por la organización.
+## 3. ¿Qué propones para resolverlo?
 
-## 3. Público y organización objetivo
+Se propone una sesión presencial de 8 horas basada en EC0288 y en los aspectos de seguridad de NOM-006-STPS-2023 que correspondan al centro de trabajo. El grupo combina explicación breve, demostraciones, ejercicios de inspección y estabilidad, maniobras supervisadas y evaluación individual, siempre que el equipo y el área sean funcionales y estén autorizados.
 
-Personas operadoras, supervisores, responsables de seguridad y personal en proceso de autorización. El curso es pertinente para centros de trabajo que utilizan montacargas verticales y pueden proporcionar equipo funcional, área delimitada, EPP, procedimientos y supervisión.
+## 4. Temario
 
-## 4. Propuesta de Valor
+| MÓDULO | QUÉ PODRÁ HACER EL PARTICIPANTE | HORAS |
+| --- | --- | ---: |
+| 1 | Explicar responsabilidades, riesgos y registros asociados con la operación segura. | 0.75 |
+| 2 | Identificar tipos, componentes críticos, desgaste y condiciones que impiden operar. | 0.75 |
+| 3 | Interpretar placa de capacidad, estabilidad y centro de gravedad antes de mover una carga. | 1 |
+| 4 | Ejecutar y documentar una inspección preoperacional con checklist. | 1 |
+| 5 | Aplicar reglas de circulación, visibilidad y convivencia con peatones. | 0.5 |
+| 6 | Realizar carga, traslado, estiba, desestiba y estacionamiento bajo supervisión. | 1.5 |
+| 7 | Reconocer riesgos de baterías, gas LP y ventilación y comunicar controles necesarios. | 0.5 |
+| 8 | Responder ante emergencias y demostrar su desempeño en la evaluación teórica y práctica. | 2 |
+| **TOTAL** |  | **8 horas** |
 
-La organización obtiene una forma de observar si la persona participante reconoce riesgos, inspecciona el equipo, interpreta la capacidad y ejecuta maniobras bajo controles definidos. El curso combina explicación, demostración, práctica y evaluación individual para que el responsable interno reciba evidencias útiles para decidir los siguientes pasos.
+## 5. ¿Cómo se vive el programa?
 
-El grupo trabaja con el montacargas disponible, su checklist y una lista de cotejo práctica, siempre que el equipo y el área hayan sido validados. La secuencia vincula placa de capacidad, estabilidad, circulación, carga, estiba, desestiba y estacionamiento con la obligación de detenerse y reportar condiciones inseguras.
+1. Encuadre, diagnóstico de experiencia y reglas críticas de seguridad.
+2. Desarrollo de fundamentos, componentes, capacidad y estabilidad con ejemplos del equipo.
+3. Demostración de inspección preoperacional y revisión de condiciones para detenerse.
+4. Práctica rotativa de circulación, carga, estiba, desestiba y estacionamiento en un área delimitada.
+5. Evaluación teórica, demostración práctica individual, retroalimentación y definición de siguientes pasos.
 
-Para que el resultado sea utilizable, la organización debe confirmar el tipo y estado del equipo, el área de práctica, los participantes, el EPP, los procedimientos y la persona responsable de seguridad. La autorización operativa, la reevaluación y cualquier DC-3 dependen del proceso que la organización valide.
+## 6. ¿Qué resultados podrá medir el cliente?
 
-## 5. Diferenciador
+- Conocimiento: resultado del examen teórico sobre riesgos, capacidad, estabilidad, inspección y emergencias.
+- Inspección: checklist completado y condiciones críticas identificadas antes de operar.
+- Desempeño: lista de cotejo de circulación, carga, estiba, desestiba y estacionamiento.
+- Transferencia: recomendaciones para autorización, refuerzo o reevaluación, validadas por el responsable interno.
 
-La propuesta convierte una lista de temas en una secuencia de desempeño. La persona participante no solo escucha reglas: inspecciona antes de operar, interpreta la placa y los límites de la carga, hace visible su decisión al circular y practica la maniobra completa bajo supervisión.
+## 7. ¿Qué hace diferente tu propuesta?
 
-Esto evita confundir asistencia con autorización. La evaluación teórica y práctica permite identificar qué criterio domina cada persona, qué condición crítica obliga a detenerse y qué refuerzo debe decidir el responsable interno. El enfoque tiene sentido cuando existe equipo funcional, área controlada y un procedimiento de operación que pueda revisarse.
+La propuesta no separa la explicación de la maniobra: conecta placa de capacidad, inspección, circulación y operación en una secuencia que puede observarse. La práctica incluye criterios críticos de seguridad y la evaluación considera el desempeño individual, sin presentar la capacitación como autorización permanente ni como certificación automática del estándar.
 
-El cambio se observa en el checklist, la lista de cotejo, los resultados individuales y las recomendaciones de autorización, refuerzo o reevaluación.
+El equipo real, el área autorizada, el checklist, la lista de cotejo y la retroalimentación permiten distinguir asistencia de desempeño demostrado. La aplicabilidad final depende de los procedimientos, equipos, EPP y controles que la organización participante valide.
 
-***De asistir a una capacitación a demostrar, con evidencia, cuándo y cómo operar o detener un montacargas.***
+## 8. Sobre ti
 
-## 6. Resultados esperados
-
-- Interpretación de capacidad, estabilidad, centro de gravedad y límites de carga.
-- Checklist preoperacional con identificación de condiciones críticas.
-- Ejecución supervisada de circulación, carga, estiba, desestiba y estacionamiento.
-- Resultado de evaluación teórica y práctica con recomendaciones para el siguiente paso.
-
-## 7. Estructura modular y duración
-
-| Módulo o bloque | Resultado o capacidad | Duración |
-|---|---|---:|
-| 1. Marco legal y responsabilidades | Reconoce obligaciones, riesgos y registros. | 0.75 h |
-| 2. Tipos y componentes críticos | Identifica componentes y condiciones de desgaste. | 0.75 h |
-| 3. Capacidad y estabilidad | Interpreta placa, límites y centro de gravedad. | 1 h |
-| 4. Inspección preoperacional | Completa checklist y detecta condiciones críticas. | 1 h |
-| 5. Circulación y puntos ciegos | Aplica reglas de tránsito y convivencia con peatones. | 0.5 h |
-| 6. Carga, estiba y desestiba | Ejecuta maniobras bajo supervisión. | 1.5 h |
-| 7. Baterías, gas LP y ventilación | Reconoce riesgos y controles de operación. | 0.5 h |
-| 8. Emergencias y evaluación | Responde ante escenarios y demuestra desempeño. | 2 h |
-| **Total** |  | **8 horas efectivas** |
-
-Los descansos se programan como tiempo adicional a las horas efectivas, conforme a la coordinación con el cliente.
-
-## 8. Entregables
-
-- Temario y materiales de trabajo.
-- Registro de asistencia y evaluación teórica.
-- Checklist preoperacional y lista de cotejo práctica.
-- Resultados individuales y recomendaciones para autorización, refuerzo o reevaluación.
-
-## 9. Alcance y exclusiones
-
-**Incluye:** capacitación presencial teórico-práctica, explicación, demostraciones, ejercicios supervisados, evaluación teórica y práctica y evidencias acordadas.
-
-**No incluye:** reparación o certificación del equipo, autorización permanente para operar, investigación de incidentes, asesoría legal, implementación de controles internos ni emisión automática de DC-3. La certificación externa del estándar no forma parte del curso.
-
-## 10. Pendientes logísticos
-
-- Modalidad: presencial teórico-práctica, sujeta a coordinación.
-- Fecha y horario: sujetos a coordinación.
-- Sede, cupo, equipo, área, cargas, tarimas, EPP y responsable de seguridad: por acordar.
-- Viáticos: a acordar con el cliente.
-
-## 11. Cierre institucional
-
-Ernesto Flores García es el instructor y responsable técnico. La coordinación comercial y logística se acuerdan con el cliente. La organización participante debe validar las condiciones de seguridad, los instrumentos y la evidencia que utilizará para sus decisiones internas.
-
-**Decisión requerida:** aprobar el alcance preliminar de 8 horas, confirmar el equipo y el área de práctica y definir los criterios de evaluación, refuerzo, reevaluación y DC-3, si aplica.
+Ernesto Flores García es el instructor y responsable técnico propuesto para el programa. Su función comprende preparar contenidos, conducir la explicación, supervisar la práctica, aplicar los instrumentos y entregar retroalimentación. Las cifras verificadas de años de experiencia, personas capacitadas y empresas atendidas están pendientes de integrar antes de la versión final; no se presentan cifras estimadas. La disponibilidad de una fotografía profesional también queda por acordar.
 
 
