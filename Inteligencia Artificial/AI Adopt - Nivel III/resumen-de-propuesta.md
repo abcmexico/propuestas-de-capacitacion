@@ -19,11 +19,7 @@ Público objetivo: Líderes, responsables de procesos y profesionales de transfo
 
 ## Propuesta de valor
 
-Si la organización desarrolla capacidad para convertir IA en proyectos de área, podrá avanzar de usos aislados y conocimiento disperso a soluciones aplicadas con fuentes, servicio y responsables mediante asistentes, investigación y construcción colaborativa, sujeto a contar con un reto real y conocimiento autorizado.
-
-AI Adopt Nivel 3 ayuda a convertir asistentes de IA en proyectos útiles para cada área, trabajando con el conocimiento real de la organización y sin perder el trato humano.
-
-La experiencia parte de una situación real: atender mejor, trabajar con documentos, investigar, preparar entregables o resolver un reto del área. Las herramientas —bases de conocimiento, investigación con fuentes, Canvas, presentaciones, correo, reuniones y datos— se utilizan como medios para resolver esa situación.
+El curso ayuda a cada área a convertir conocimiento y herramientas de IA en un proyecto aplicable al servicio. El equipo trabaja con documentos, bases de conocimiento e investigación con fuentes; prepara entregables y resuelve un reto real mediante asistentes. El resultado es un proyecto explicado, revisable y con siguientes pasos, sujeto a información autorizada y responsables del área.
 
 ## Temario
 
@@ -57,13 +53,7 @@ La experiencia parte de una situación real: atender mejor, trabajar con documen
 
 ## Diferenciador
 
-En muchas empresas, la IA ya se está usando, pero todavía cuesta convertirla en algo útil para cada área. Hay herramientas y entusiasmo, aunque el conocimiento de la organización sigue disperso y el servicio no siempre gana en claridad o cercanía.
-
-El diferenciador está en trabajar con el conocimiento real de cada área y convertirlo en un proyecto concreto, sin separar la capacidad de la IA de la experiencia de las personas y del trato que reciben los clientes.
-
-El cambio no consiste solamente en aprender nuevas funciones. Consiste en que cada equipo pueda convertir su conocimiento en una forma de trabajo asistida por IA, atender mejor y construir un proyecto que tenga sentido para su área.
-
-El curso ayuda a pasar del uso aislado de herramientas a una aplicación concreta que el equipo puede explicar, revisar y continuar desarrollando.
+El diferenciador es trabajar con el conocimiento real del área sin separar la eficiencia de IA del trato humano. La secuencia conecta cliente, situaciones difíciles, fuentes, documentos, presentaciones y datos con un proyecto colaborativo. Así, el equipo pasa del uso aislado de herramientas a una aplicación que puede explicar, revisar y continuar.
 
 ## Sobre el instructor
 
