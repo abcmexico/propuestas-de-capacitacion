@@ -3,61 +3,58 @@
 | Campo | Información |
 | --- | --- |
 | Experto | Ernesto Flores García |
-| Horas y sesiones | 25 h 40 min efectivas |
-| Modalidad | Por coordinar |
-| Número de participantes | Sujeto a confirmación según la dinámica y las condiciones del curso |
+| Horas y sesiones | 28 horas |
+| Modalidad | Presencial o virtual síncrona, por acordar |
+| Número de participantes | Sujeto a confirmación |
 
 ## NIVEL II — ANALÍTICA APLICADA, DECISIONES Y AUTOMATIZACIÓN CON INTELIGENCIA ARTIFICIAL
 
-Interpretar un informe, justificar una decisión bajo incertidumbre y dejar un procedimiento probado que permita repetir el análisis con datos autorizados.
+Las organizaciones que ya producen análisis necesitan llevarlos a decisiones defendibles, recomendaciones medibles y procedimientos reutilizables. Se propone un curso de 28 horas programadas, distribuido en 7 sesiones de 4 horas, para participantes con fundamentos de datos, R/RStudio, Quarto y prompting RAFA. El recorrido culmina en un análisis de decisión con incertidumbre, una skill analítica reutilizable, un informe Quarto, una presentación ejecutiva, un plan de acción y una bitácora de IA.
 
 ## Reto a cubrir
 
-En el caso hipotético, un equipo recibe un informe que debe traducir en una recomendación. Para respaldarla necesita comprobar los supuestos del análisis, entender sus límites y documentar cómo obtener de nuevo los resultados. La necesidad y el proceso concretos quedan sujetos a validación con la organización participante.
+La situación de partida es que existen análisis, indicadores y herramientas, pero no siempre se convierten en decisiones defendibles. La brecha principal es fortalecer la inferencia, la incertidumbre, los escenarios, la priorización y la automatización reproducible. El curso trabaja sobre un caso autorizado y un entorno funcional para practicar una decisión o análisis recurrente.
 
-Público objetivo: Analistas, responsables de procesos y líderes de área que interpreten informes o intervengan en decisiones basadas en datos. El curso es pertinente para equipos que deben revisar y repetir análisis recurrentes. Al inicio se verifican fundamentos de datos, visualización y análisis descriptivo, uso básico de RStudio y Quarto, prompting RAFA y disponibilidad de un entorno funcional. El Nivel I es antecedente curricular y sus capacidades pueden acreditarse mediante diagnóstico.
+Público objetivo: Analistas, responsables de procesos, líderes de área y profesionales de transformación, datos o tecnología que necesitan convertir análisis en decisiones y procedimientos reutilizables
 
 ## Propuesta de valor
 
-Cuando una decisión depende de un informe, la organización necesita saber qué respalda la recomendación y si podrá volver a comprobarla con el siguiente conjunto de datos. El curso prepara al equipo para sostener esa decisión con evidencia trazable y conservar un procedimiento de revisión que pueda ejecutar otra persona.
+La organización necesita convertir una decisión en valor observable y cambiar su práctica de análisis.
 
-El grupo usa el mismo caso para revisar supuestos y resultados, priorizar una acción y preparar una skill con pruebas. Esto permite revisar qué cálculo sostiene la recomendación, qué condiciones podrían cambiarla y en qué punto corresponde la validación humana antes de usar el informe actualizado.
+Si la organización desarrolla la capacidad de seleccionar e interpretar análisis aplicados, justificar una decisión bajo incertidumbre y reutilizar procedimientos analíticos, podrá avanzar de análisis aislados a recomendaciones accionables y flujos reproducibles, mediante práctica con R, Quarto, Codex, Julia y una integración MCP controlada, sujeto a datos autorizados, entorno funcional y revisión humana.
 
-Para aplicar lo aprendido al trabajo, la organización participante deberá confirmar el informe o autorizar datos de práctica, habilitar un entorno técnico y designar a quien revisaría los resultados y el seguimiento de la recomendación. Mientras se coordinan esos recursos, el caso de aprendizaje puede trabajarse con datos sintéticos.
+El resultado no es únicamente capacitación: es un paquete de evidencias de aprendizaje y productos de trabajo —análisis, skill, informe, presentación, plan y bitácora— que cambia la relación entre análisis y decisión y aporta valor práctico, sin equivaler por sí mismo a implementación productiva ni a aprobación organizacional.
 
 ## Temario
 
 | MÓDULO | QUÉ PODRÁ HACER EL PARTICIPANTE | HORAS |
 | --- | --- | ---: |
-| 6. Estadística aplicada, inferencia, comparación y simulación | Justificar e interpretar una comparación y explorar escenarios con supuestos explícitos. | 8 h programadas, 7 h 20 min efectivas, 40 min de recesos |
-| 7. Insights, escenarios y recomendaciones accionables | Priorizar una recomendación con acción, responsable, plazo e indicador. | 4 h programadas, 3 h 40 min efectivas, 20 min de receso |
-| 8. Skills, MCP, automatización, reportes y gobierno de IA | Documentar y probar un procedimiento reutilizable y revisar una integración demostrativa con permisos mínimos. | 8 h programadas, 7 h 20 min efectivas, 40 min de recesos |
-| 9. Proyecto integrador, comunicación y evaluación | Reproducir el informe, auditar el proceso y defender la recomendación. | 8 h programadas, 7 h 20 min efectivas, 40 min de recesos |
-| **TOTAL** |  | **25 h 40 min efectivas** |
-
-Las **28 h programadas** comprenden las **25 h 40 min efectivas** y **2 h 20 min de recesos**. Los 20 min de receso por sesión se programan dentro de la jornada y fuera del tiempo efectivo, conforme a la coordinación con la organización participante. El trabajo independiente es adicional.
+| 6. Estadística aplicada, inferencia, comparación y simulación | Selecciona e interpreta métodos y escenarios con supuestos y límites | 8 h |
+| 7. Insights, escenarios y recomendaciones accionables | Traduce hallazgos en acciones priorizadas y medibles | 4 h |
+| 8. Skills, MCP, automatización, reportes y gobierno de IA | Construye y prueba un procedimiento reutilizable | 8 h |
+| 9. Proyecto, comunicación y evaluación | Integra problema, datos, análisis, recomendación y defensa | 8 h |
+| TOTAL |  | 28 h programadas |
 
 ## Cómo se vive el programa
 
-1. Encuadre y revisión de un informe, sus supuestos y la decisión que debe sustentar.
-2. Análisis aplicado de resultados, incertidumbre, escenarios y recomendaciones.
-3. Diseño y prueba de una skill o procedimiento reutilizable.
-4. Reproducción del informe en Quarto y documentación de la revisión humana.
-5. Defensa de la recomendación, evaluación y retroalimentación.
+1. Encuadre y diagnóstico del reto.
+2. Explicación y demostración de herramientas.
+3. Práctica guiada con el caso del programa.
+4. Integración de evidencias, evaluación y retroalimentación.
+5. Definición de transferencia y siguientes pasos.
 
 ## Resultados medibles
 
-- Justificar el método de análisis e interpretar resultados, incertidumbre, supuestos y límites.
-- Entregar una recomendación priorizada con acción, responsable, plazo e indicador de seguimiento.
-- Probar una skill con criterios de aceptación, reproducir el informe en Quarto y documentar la intervención de IA y la revisión humana.
+- Análisis de decisión con incertidumbre: Base para discusión y recomendación
+- Matriz de insights y plan de acción: Priorizar acciones y seguimiento
+- Skill analítica documentada y probada: Reutilizar una solicitud recurrente
+- Integración MCP demostrativa: Mostrar un flujo autorizado con permisos mínimos
 
 ## Diferenciador
 
-El equipo empieza por la decisión que debe sustentar y usa esa pregunta para seguir el rastro desde la conclusión hasta los resultados, los datos y los supuestos. La lectura del informe se convierte así en una revisión que permite explicar qué se sostiene, dónde persiste incertidumbre y qué comprobación falta antes de actuar.
+La brecha entre calcular un resultado y usarlo para decidir: interpretación de incertidumbre, priorización, escenarios, control de automatizaciones y comunicación ejecutiva.
 
-En informes recurrentes, esa revisión se conserva en una skill documentada, un informe reproducible en Quarto y una bitácora. El equipo prueba el procedimiento con entradas autorizadas, coteja las salidas con el informe y registra la revisión humana antes de defender la recomendación y su indicador de seguimiento.
-
-***La decisión queda acompañada de un procedimiento que otra persona puede volver a ejecutar y revisar.***
+El participante conecta problema → datos → análisis → interpretación → recomendación → comunicación, documenta
 
 ## Sobre el instructor
 
