@@ -65,6 +65,10 @@ El cliente define el caso prioritario, autoriza las fuentes y herramientas, desi
 - [Análisis de datos empresariales con Inteligencia Artificial - Nivel I](./An%C3%A1lisis%20de%20datos%20empresariales%20con%20Inteligencia%20Artificial%20-%20Nivel%20I/)
 - [Análisis de datos empresariales con Inteligencia Artificial - Nivel II](./An%C3%A1lisis%20de%20datos%20empresariales%20con%20Inteligencia%20Artificial%20-%20Nivel%20II/)
 
+## Recursos
+
+- [Radar de ABCMéxico](https://radar.abc-mexico.com/)
+
 ## Contacto
 
 - **Correo:** [eflores@ernesto-mc-flores.com](mailto:eflores@ernesto-mc-flores.com)
