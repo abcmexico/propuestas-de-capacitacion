@@ -208,7 +208,7 @@ Exposición breve, diálogo guiado, demostración, práctica individual, anális
 | Organización participante | Convocatoria, contexto, accesos y casos autorizados. |
 | Participantes | Asistencia, prácticas, caso de negocio y aplicación. |
 
-# **12. Supuestos y Condiciones de Ejecución**
+# **13. Supuestos y Condiciones de Ejecución**
 
 - La duración de 12 horas proviene de la presentación: Factor Humano 4 h e IA 8 h.
 - Modalidad, cupo, calendario y herramientas se definirán con cliente.
