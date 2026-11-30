@@ -3,69 +3,67 @@
 | Campo | Información |
 | --- | --- |
 | Experto | Ernesto Flores García |
-| Horas y sesiones | 16 horas efectivas (960 min) |
-| Modalidad | Por coordinar |
-| Número de participantes | Sujeto a confirmación según la dinámica y las condiciones del curso |
+| Horas y sesiones | 8 horas (480 min). Una jornada propuesta, sujeta a coordinación. |
+| Modalidad | Presencial grupal. Caso didáctico para la propuesta. |
+| Número de participantes | Sujeto a confirmación |
 
-## 5S+1S para la mejora continua
+## IMPLEMENTACIÓN DE LA METODOLOGÍA 5S+1S PARA LA MEJORA CONTINUA
 
-Convertir un área con orden, ubicación, limpieza o seguimiento variables en un diagnóstico verificable, controles visuales y un plan de acción que el equipo pueda revisar y sostener con seguridad.
+En un área de herramientas y consumibles, la misma búsqueda puede tomar tiempos distintos entre personas o turnos. Se propone un curso presencial grupal de 8 horas efectivas, distribuido en 9 módulos, para personal operativo, responsables del área y supervisores. El recorrido culmina en un diagnóstico, una propuesta básica de implementación de 5S+1S, una auditoría simulada y un plan de acción para comprobar los cambios en un piloto posterior sujeto a autorización.
 
 ## Reto a cubrir
 
-La iniciativa parte del portafolio de capacitación y todavía no tiene una organización participante ni un área definidos. El curso responde a la necesidad preliminar de aprender a diagnosticar un espacio de trabajo, aplicar las 5S y mantener las mejoras mediante controles visuales, auditoría y seguimiento.
+La situación de partida es que las búsquedas de artículos compartidos pueden variar entre personas o turnos. La brecha principal es que la variación puede relacionarse con ubicación, identificación, devolución o reposición. Si no se interviene, faltan reglas visibles para devolver, reponer y detectar desviaciones. El curso trabaja sobre un caso didáctico para ensayar decisiones antes de autorizar un piloto real.
 
-Público objetivo: El público específico y la organización objetivo están pendientes de confirmar. La propuesta es pertinente para personal operativo, supervisores, líderes de área, responsables de procesos y personas que deban facilitar la mejora de un área con materiales, herramientas o insumos compartidos.
+Público objetivo: Personal operativo y de almacén, responsables del área, supervisores, líderes de turno y facilitadores internos de mejora.
 
 ## Propuesta de valor
 
-Una organización obtiene una base común para decidir qué debe permanecer en el área, dónde debe ubicarse, cómo se verifica la limpieza y quién da seguimiento a los hallazgos. El curso ayuda a convertir observaciones dispersas sobre orden y seguridad en un diagnóstico, una propuesta de organización y controles que puedan revisarse.
+La organización necesita decidir dónde ubicar las herramientas de uso frecuente y cómo controlar que vuelvan a su lugar. En un área donde las búsquedas varían entre personas o turnos, el curso ofrece un criterio compartido para relacionar el uso de cada artículo con su ubicación y sostener esa decisión durante el trabajo diario.
 
-El grupo levanta una línea base, aplica clasificación ABC, tarjeta roja, técnica de las 4P, control visual, rol de limpieza y auditoría. Cada herramienta deja una evidencia relacionada con una decisión: qué retirar o conservar, dónde colocar, cómo identificar, qué condición insegura controlar y qué acción debe cerrarse.
+El equipo analiza el flujo de retiro, devolución y reposición, prepara una clasificación por frecuencia y propone marcas que indican dónde va cada artículo y cuánto debe haber disponible. El croquis inicial, la propuesta de organización y la auditoría del ejercicio muestran qué decisiones están respaldadas y qué dudas debe resolver el responsable antes de cambiar el área.
 
-El beneficio operativo depende de que la organización participante defina un área, autorice el acceso, proporcione información suficiente y designe a quien valide los cambios. La ruta base dura 16 horas. Si se requiere formar facilitadores internos, la extensión opcional agrega 16 horas: 8 de taller y 8 de implementación acompañada.
+El valor para una organización con este problema está en contar con un piloto acotado y una forma de verificarlo. Su aplicación requiere acceso autorizado, información de uso y una persona que valide los cambios. Con esos insumos, el responsable puede decidir qué probar y cómo comparar búsquedas, devoluciones y acciones de cierre en condiciones equivalentes. El curso no compromete una reducción numérica ni una implementación en sitio.
 
 ## Temario
 
 | MÓDULO | QUÉ PODRÁ HACER EL PARTICIPANTE | HORAS |
 | --- | --- | ---: |
-| Fundamentos, alcance y enfoque 5S+1S | Distinguir las cinco S, el EC0491 y la +1S Seguridad como complemento. | 60 min |
-| Diagnóstico del área y línea base | Describir el área, su flujo y sus necesidades de mejora. | 120 min |
-| Seguridad (+1S) para intervenir el área | Identificar condiciones inseguras y definir controles previos. | 90 min |
-| Seiri / Selección | Clasificar materiales y justificar tarjetas rojas. | 120 min |
-| Seiton / Organización y control visual | Proponer ubicaciones, límites y señalización. | 120 min |
-| Seiso / Limpieza e inspección | Definir roles y registrar causas recurrentes. | 90 min |
-| Seiketsu / Estandarización | Diseñar estándares visuales y criterios de reposición. | 90 min |
-| Shitsuke / Disciplina y seguimiento | Establecer rutinas, responsables y evidencias. | 90 min |
-| Auditoría, evaluación y plan de acción | Priorizar hallazgos y definir acciones verificables. | 180 min |
-| **TOTAL** |  | **16 horas efectivas (960 min)** |
-
-La extensión opcional *train the trainers* agrega 16 horas adicionales: 8 horas de taller para facilitadores internos y 8 horas de implementación acompañada. Los descansos se programan como tiempo adicional a las horas efectivas, conforme a la coordinación con la organización participante.
+| 1. Fundamentos y enfoque 5S+1S | Distingue las cinco prácticas y el hábito personal Shikari con un ejemplo de devolución. | 0.50 h |
+| 2. Diagnóstico del área | Describe el flujo, la distribución actual y cómo levantar una línea base de búsqueda. | 1.00 h |
+| 3. Seguridad en la implementación 5S+1S | Identifica condiciones de riesgo y propone controles antes de intervenir el área. | 0.75 h |
+| 4. Seiri / Selección | Clasifica materiales por frecuencia de uso y justifica una decisión con tarjeta roja. | 1.00 h |
+| 5. Seiton / Organización | Propone ubicaciones y límites de almacenamiento aplicando las 4P. | 1.00 h |
+| 6. Seiso / Limpieza | Asigna rutinas de inspección y limpieza y registra causas recurrentes. | 0.75 h |
+| 7. Seiketsu / Estandarización | Define señales, límites visibles y criterios de reposición para el área. | 0.75 h |
+| 8. Shitsuke y Shikari | Define una revisión de equipo y un hábito personal verificable al cerrar el turno. | 0.75 h |
+| 9. Evaluación y plan de acción | Justifica hallazgos de una auditoría simulada y propone acciones con responsables y plazos. | 1.50 h |
+| TOTAL |  | 8 horas efectivas (480 min) |
 
 ## Cómo se vive el programa
 
-1. Encuadre, diagnóstico del área y construcción de la línea base.
-2. Identificación de riesgos y aplicación de herramientas 5S+1S.
-3. Diseño de clasificación, ubicación, limpieza, controles y estándares visuales.
-4. Auditoría de práctica, priorización de hallazgos y plan de acción.
-5. Evaluación y retroalimentación; si aplica, práctica de facilitación e implementación acompañada.
+1. Encuadre, criterios de logro y condiciones de seguridad.
+2. Diagnóstico del área y formulación de hipótesis sobre la búsqueda.
+3. Aplicación de clasificación, organización, limpieza y controles visuales.
+4. Ensayo de búsqueda, devolución, auditoría y plan de acción.
+5. Presentación, evaluación y retroalimentación.
 
 ## Resultados medibles
 
-- Elaborar un diagnóstico del área con línea base, flujo operativo, necesidades de mejora y condiciones de seguridad observadas.
-- Presentar una propuesta de 5S con clasificación ABC, tarjeta roja, Lay Out, señalización, rol de limpieza y estándares visuales.
-- Explicar una auditoría de práctica y convertir sus hallazgos en acciones con responsable, plazo y evidencia de cierre.
-- Si se contrata la extensión, facilitar una actividad y acompañar una implementación en un área autorizada.
+- Carpeta didáctica de diagnóstico y propuesta: Revisar el flujo, el croquis inicial, riesgos, clasificación, tarjeta roja, croquis propuesto, rol de limpieza, estándar visual y compromiso de cierre.
+- Presentación, auditoría simulada y plan de acción: Revisar criterios, hallazgos, responsables, plazos y evidencia de cierre.
+- Registro de evaluación interna y retroalimentación: Identificar capacidades demostradas y ajustes para la transferencia al puesto.
+- Evidencia de aprendizaje: Aplicación de un criterio de 5S+1S en el ejercicio, con sustento observable.
 
 ## Diferenciador
 
-Las personas participantes dejan de tratar el orden como una actividad aislada de limpieza y aprenden a relacionar cada decisión con el flujo de trabajo, el uso de los materiales, la condición de seguridad y la evidencia que permitirá revisarla. La práctica comienza con un diagnóstico y no con el movimiento inmediato de objetos.
+Las personas participantes practican la secuencia completa de pedir una herramienta, localizarla, devolverla y revisar su ubicación al final del turno. A partir de la frecuencia de uso explican por qué asignan cada lugar, cómo se identifica y qué cantidad admite. La propuesta se somete a una búsqueda de prueba con el mismo criterio que se usaría al levantar la línea base.
 
-El curso distingue la 5S respaldada como referencia por el EC0491 de la +1S Seguridad, que se incorpora como complemento didáctico para reconocer riesgos y definir controles antes de intervenir. Así se evita atribuir al estándar una sexta S que no forma parte de su alcance técnico específico.
+La revisión de equipo asociada con Shitsuke comprueba si se cumple lo acordado. El componente Shikari añade una conducta personal que se puede observar al cierre de turno: devolver la herramienta, comprobar que quedó en su ubicación y avisar si detecta un faltante o una condición que el siguiente turno necesita conocer.
 
-La propuesta cobra sentido cuando el área tiene materiales compartidos, búsquedas variables, fuentes recurrentes de suciedad o controles que no se aplican de la misma manera entre turnos. El resultado observable es una carpeta con diagnóstico, ABC, tarjetas rojas, Lay Out, estándares visuales, bitácora, auditoría y plan de acción. En la extensión, cada facilitador además conduce una práctica y acompaña la implementación autorizada.
+Cada equipo presenta su croquis, la regla de devolución y un hallazgo de la auditoría simulada. El responsable del área puede revisar la relación entre la ubicación elegida, la evidencia y la acción propuesta antes de considerar un piloto.
 
-***La mejora queda lista para sostenerse cuando otra persona puede interpretar el control, trabajar con seguridad y demostrar qué cambió y qué falta cerrar.***
+*El orden queda documentado cuando otra persona puede localizar la herramienta, devolverla y detectar un faltante siguiendo la misma regla.*
 
 ## Sobre el instructor
 
