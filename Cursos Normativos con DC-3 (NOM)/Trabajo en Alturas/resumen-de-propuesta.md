@@ -17,7 +17,7 @@ Público objetivo: Personal operativo, supervisores, responsables de seguridad y
 
 ## Propuesta de valor
 
-La capacitación convierte la norma y los procedimientos de seguridad en comportamientos observables: planear, revisar, colocarse, ajustar, inspeccionar y retirar el arnés, además de comunicar condiciones inseguras.
+El curso convierte la planeación y la norma de trabajo en alturas en conductas observables: reconocer peligros, seleccionar controles, inspeccionar el equipo y usar correctamente el arnés. Mediante práctica supervisada y lista de cotejo, la organización obtiene evidencia individual para decidir refuerzos, autorización interna y aplicación de sus procedimientos, sin sustituir permisos, análisis de riesgos ni plan de rescate.
 
 ## Temario
 
@@ -50,7 +50,7 @@ La capacitación convierte la norma y los procedimientos de seguridad en comport
 
 ## Diferenciador
 
-El curso integra responsabilidades, evaluación de riesgos, sistemas personales contra caídas, inspección y comunicación de emergencias. La práctica está deliberadamente limitada a la colocación, ajuste, inspección y retiro del arnés bajo supervisión.
+El diferenciador es delimitar la práctica al uso correcto del arnés: colocación, ajuste, inspección y retiro bajo supervisión. La secuencia conecta responsabilidades, evaluación de riesgos, equipo, comunicación y emergencias, y convierte la demostración individual en evidencia para revisar procedimientos y decisiones internas, sin simular anclajes, carga o suspensión.
 
 ## Sobre el instructor
 
