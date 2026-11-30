@@ -166,7 +166,7 @@ Exposición breve, demostración, práctica individual, simulaciones de comunica
 | Organización participante | Convocatoria, contexto, accesos y casos autorizados. |
 | Participantes | Asistencia, prácticas, construcción de skill y aplicación. |
 
-# **14. Supuestos, A acordar, límites y aprobaciones**
+# **12. Supuestos y Condiciones de Ejecución**
 
 - La duración de 12 horas proviene de la diapositiva 10 de la presentación fuente.
 - El ICP es una hipótesis validable; no se infiere comprador, sector o presupuesto.
@@ -215,27 +215,27 @@ El cliente debe confirmar la decisión sobre alcance, modalidad, caso, herramien
 
 Confirmar organización objetivo, modalidad, cupo, herramientas autorizadas, caso de trabajo, evaluación y autorización para HTML/PPTX.
 
-## **Impacto esperado**
+# **14. Impacto esperado**
 
 | Impacto | Cambio observable | Evidencia | Indicador sugerido |
 | :---- | :---- | :---- | :---- |
 | Aplicación al puesto | La persona convierte una tarea real en una skill reutilizable | Skill y caso aplicado | Skill validada por el área |
 | Transferencia | El equipo incorpora IA en una práctica concreta con criterios | Plan de aplicación y revisión | Seguimiento acordado |
 
-## **Referencias y control de fuentes**
+# **15. Referencias y control de fuentes**
 
 La referencia principal es la especificación maestra y las fuentes institucionales validadas.
 
 Las fuentes, supuestos y recomendaciones deben quedar registradas y separadas de los datos confirmados antes de aprobar la propuesta.
 
-## **Puerta de aprobación y QA**
+# **16. Revisión, aprobación y control de calidad**
 
 - [ ] Módulos, bloques y horas coinciden con la especificación maestra.
 - [ ] Impactos tienen evidencia e indicador.
 - [ ] No hay placeholders ni datos de cliente no confirmados.
 - [ ] HTML y PPTX se comparan contra la plantilla institucional.
 
-## **Resultados y transferencia**
+# **17. Resultados y transferencia**
 
 | Resultado | Qué demuestra | Qué no demuestra |
 | :---- | :---- | :---- |
