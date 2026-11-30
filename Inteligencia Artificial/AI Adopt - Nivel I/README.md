@@ -47,7 +47,7 @@ El avance se observa cuando se identifica un uso pertinente y sus límites, se p
 
 La progresión modular va de comprender el cambio a reconocer riesgos, practicar una tarea real, construir un caso y decidir la continuidad.
 
-La especificación maestra es la fuente única de módulos y horas. La distribución vigente es de 12 horas y 9 módulos; cualquier cambio debe reflejarse en propuesta, HTML, PPTX, evaluación y planeación.
+La propuesta contempla 12 horas y 9 módulos; cualquier cambio de alcance, duración o contenidos se acuerda antes de impartir el curso.
 
 ## **Productos, evidencias y transferencia**
 
@@ -66,9 +66,9 @@ Los casos, herramientas, licencias, criterios de evaluación y continuidad queda
 
 ## **Decisión requerida del cliente**
 
-El cliente debe confirmar la decisión sobre alcance, modalidad, caso, herramientas, cupo y autorización de producción.
+El cliente debe confirmar la decisión sobre alcance, modalidad, caso, herramientas y cupo.
 
-Confirmar alcance, modalidad, cupo, herramientas, caso de práctica, criterios de evaluación y autorización para generar HTML y PPTX.
+Confirmar alcance, modalidad, cupo, herramientas, caso de práctica y criterios de evaluación.
 
 # **2. Entendimiento de la Necesidad**
 
