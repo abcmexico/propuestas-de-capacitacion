@@ -19,11 +19,7 @@ Público objetivo: Analistas, responsables de procesos, líderes de área y prof
 
 ## Propuesta de valor
 
-La organización necesita convertir una decisión en valor observable y cambiar su práctica de análisis.
-
-Si la organización desarrolla la capacidad de seleccionar e interpretar análisis aplicados, justificar una decisión bajo incertidumbre y reutilizar procedimientos analíticos, podrá avanzar de análisis aislados a recomendaciones accionables y flujos reproducibles, mediante práctica con R, Quarto, Codex, Julia y una integración MCP controlada, sujeto a datos autorizados, entorno funcional y revisión humana.
-
-El resultado no es únicamente capacitación: es un paquete de evidencias de aprendizaje y productos de trabajo —análisis, skill, informe, presentación, plan y bitácora— que cambia la relación entre análisis y decisión y aporta valor práctico, sin equivaler por sí mismo a implementación productiva ni a aprobación organizacional.
+El curso convierte análisis aplicados en decisiones defendibles, recomendaciones medibles y procedimientos reutilizables. Las personas interpretan incertidumbre, priorizan acciones, documentan supuestos y construyen una skill analítica con pruebas, reporte y presentación ejecutiva. El resultado es un paquete de evidencias y productos de trabajo para un caso autorizado, no una implementación productiva ni una aprobación organizacional.
 
 ## Temario
 
@@ -52,9 +48,7 @@ El resultado no es únicamente capacitación: es un paquete de evidencias de apr
 
 ## Diferenciador
 
-La brecha entre calcular un resultado y usarlo para decidir: interpretación de incertidumbre, priorización, escenarios, control de automatizaciones y comunicación ejecutiva.
-
-El participante conecta problema → datos → análisis → interpretación → recomendación → comunicación, documenta
+El diferenciador es conectar problema, datos, análisis, incertidumbre, recomendación y comunicación dentro de un procedimiento probado. El participante no solo calcula: explicita supuestos, convierte hallazgos en acciones con responsables e indicadores y prueba una skill con criterios de aceptación, trazabilidad y revisión humana, usando automatización e integración MCP bajo permisos mínimos.
 
 ## Sobre el instructor
 
