@@ -224,7 +224,13 @@ Confirmar organización participante, modalidad, cupo, herramientas autorizadas,
 
 # **15. Referencias y control de fuentes**
 
-Las referencias serán las fuentes técnicas e institucionales acordadas con la organización participante. Los supuestos y elementos por acordar se distinguirán de la información confirmada.
+| Referencia | Uso en la propuesta |
+|---|---|
+| Programa y temario del curso | Contenidos, duración, módulos y productos de aprendizaje |
+| Fuentes técnicas e institucionales autorizadas | Conceptos, prácticas y criterios de uso responsable |
+| Casos, documentos y datos de la organización participante | Ejercicios, contextualización y transferencia al puesto |
+
+Los supuestos y aspectos pendientes de definición se distinguirán de la información confirmada. Las fuentes y materiales proporcionados por la organización participante se utilizarán únicamente con su autorización.
 
 # **16. Revisión y aprobación**
 
