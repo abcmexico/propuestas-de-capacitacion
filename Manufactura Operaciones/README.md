@@ -20,7 +20,7 @@ La capacitación no sustituye las decisiones del cliente ni equivale por sí mis
 
 | Curso | Enfoque | Resultado esperado |
 | --- | --- | --- |
-| [5S+1S](./5S%2B1S/) | Selección, organización, limpieza, estandarización, disciplina y hábito personal Shikari | Diagnóstico didáctico, propuesta básica de organización, auditoría simulada y plan de acción |
+| [5S+1S (Incluye DC-3)](./5S%2B1S%20%28Incluye%20DC-3%29/) | Selección, organización, limpieza, estandarización, disciplina y hábito personal Shikari | Diagnóstico didáctico, propuesta básica de organización, auditoría simulada y plan de acción |
 
 ## Cómo elegir un curso
 
@@ -49,7 +49,7 @@ El cliente define el área o proceso prioritario, autoriza el acceso y las fuent
 
 ## Propuestas detalladas
 
-- [5S+1S](./5S%2B1S/)
+- [5S+1S (Incluye DC-3)](./5S%2B1S%20%28Incluye%20DC-3%29/)
 
 ## Recursos
 
