@@ -1,7 +1,5 @@
 # **PROPUESTA DE CAPACITACIÓN: Servicio que conecta + Asistentes de IA**
 
-**Versión editorial:** 2.1
-
 Cliente: Por acordar con cliente  
 Ubicación: Por acordar con cliente  
 Fecha: 2026-11-11  
@@ -46,7 +44,7 @@ El avance se observa cuando el equipo sabe dónde puede ayudar un asistente, tra
 
 El curso se dirige a líderes empresariales, responsables de procesos y profesionales de transformación, datos, tecnología, riesgos y cumplimiento que necesiten evaluar oportunidades de uso de IA, establecer límites de autonomía y diseñar controles prácticos.
 
-La organización objetivo es validable. La fuente no confirma sector, tamaño de empresa, comprador, presupuesto, madurez ni evidencia de demanda. Estos elementos deben confirmarse antes del cierre comercial.
+La organización participante, el caso de aplicación y las condiciones de transferencia se confirmarán con el cliente antes de iniciar.
 
 # **3. Entendimiento de la Necesidad**
 
@@ -168,7 +166,7 @@ El curso se desarrollará mediante exposición breve, demostraciones, casos, sim
 ## **Incluye**
 
 - Diseño e impartición del curso de 16 horas.
-- Actividades y evidencias descritas en la especificación maestra.
+- Actividades y evidencias descritas en el temario acordado.
 - Borradores de productos para revisión organizacional.
 - QA estructural y trazabilidad de fuentes.
 
@@ -182,7 +180,7 @@ El curso se desarrollará mediante exposición breve, demostraciones, casos, sim
 ## **Condiciones**
 
 - La capacitación se ajustará al contexto y a la información validada por la organización cliente.
-- La especificación maestra controla módulos, tiempos y alcance.
+- El temario acordado controla módulos, tiempos y alcance.
 - Los cambios de alcance, participantes, sede, modalidad o duración se validarán antes de impartir.
 
 # **12. Roles y Responsabilidades**
@@ -212,7 +210,7 @@ El curso se desarrollará mediante exposición breve, demostraciones, casos, sim
 
 La progresión modular va de la situación de servicio al conocimiento del área, investigación con fuentes, diseño, revisión humana y continuidad.
 
-La especificación maestra es la fuente única de 16 horas y 10 módulos: 4 horas de factor humano y 12 horas de inteligencia artificial. El desglose debe coincidir en HTML, PPTX, manuales, evaluación y planeación.
+La propuesta contempla 16 horas y 10 módulos: 4 horas de factor humano y 12 horas de inteligencia artificial. La distribución se confirmará con la organización participante.
 
 ## **Productos, evidencias y transferencia**
 
@@ -233,7 +231,7 @@ Se deben confirmar organización, caso, documentos autorizados, herramientas, li
 
 El cliente debe confirmar la decisión sobre proyecto, responsable, condiciones y siguiente paso.
 
-Confirmar organización objetivo, caso de proyecto, modalidad, cupo, herramientas, calendario, criterios de evaluación y autorización de productos visuales.
+Confirmar organización participante, caso de proyecto, modalidad, cupo, herramientas, calendario y criterios de evaluación.
 
 # **14. Impacto esperado**
 
@@ -245,11 +243,15 @@ Confirmar organización objetivo, caso de proyecto, modalidad, cupo, herramienta
 
 # **15. Referencias y control de fuentes**
 
-Las referencias serán las fuentes técnicas e institucionales acordadas con la organización participante.
+| Referencia | Uso en la propuesta |
+|---|---|
+| Programa y temario del curso | Contenidos, duración, módulos y productos de aprendizaje |
+| Fuentes técnicas e institucionales autorizadas | Conceptos, prácticas y criterios de uso responsable |
+| Casos, documentos y datos de la organización participante | Ejercicios, contextualización y transferencia al puesto |
 
-Las fuentes consultadas, supuestos y elementos por acordar deben distinguirse de la información confirmada. No se presenta una capacidad de adopción como resultado garantizado sin línea base y validación.
+Los supuestos y aspectos pendientes de definición se distinguirán de la información confirmada. Las fuentes y materiales proporcionados por la organización participante se utilizarán únicamente con su autorización.
 
-# **16. Revisión, aprobación y control de calidad**
+# **16. Revisión y aprobación**
 
 Antes de programar, la organización participante y el consultor confirman por escrito el alcance, modalidad, cupo, módulos, duración, fechas, entregables e inversión. La organización participante valida el caso, los datos o documentos que autoriza compartir y las condiciones para realizar las actividades.
 
@@ -257,10 +259,10 @@ Antes de programar, la organización participante y el consultor confirman por e
 | :---- | :---- | :---- | :---- |
 | Alcance, modalidad, cupo y calendario | Organización participante y consultor | Confirmación escrita | A acordar |
 | Caso, documentos y datos autorizados | Responsable de la organización participante | Autorización correspondiente | A acordar |
-| Evaluación y productos del curso | Consultor y responsable del área | Criterios y productos acordados | Por validar |
+| Evaluación y productos del curso | Consultor y responsable del área | Criterios y productos acordados | A acordar |
 | Continuidad y responsables | Organización participante | Siguiente paso acordado | A acordar |
 
-Si falta una definición, se conserva abierta y no se presenta como aprobada. El cierre distingue entre participante evaluado y continuidad aceptada por el responsable de la organización participante.
+Si falta una definición, se conserva abierta y no se presenta como aprobada.
 
 # **17. Resultados y transferencia**
 
@@ -276,15 +278,6 @@ Si falta una definición, se conserva abierta y no se presenta como aprobada. El
 | Impacto | Cambio observable | Evidencia | Línea base | Indicador | Responsable | Horizonte |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | Proyectos aplicados | El área cuenta con un caso trabajado y explicable | Proyecto con fuentes y siguiente paso | Uso aislado | Caso priorizado con responsable | Responsable del proyecto | Cierre y seguimiento |
-
-
-| Lámina | Contenido |
-| :---- | :---- |
-| 1–3 | Portada, necesidad y objetivo |
-| 4–5 | Módulos y progresión |
-| 6 | Impacto |
-| 7–9 | Experto, resumen y respaldo institucional |
-| 10 | Contacto |
 
 La aprobación del cliente cubre alcance, modalidad, duración, participantes y calendario.
 
