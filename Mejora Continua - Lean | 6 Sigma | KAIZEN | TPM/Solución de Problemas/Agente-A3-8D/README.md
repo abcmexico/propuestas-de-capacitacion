@@ -30,3 +30,7 @@ Descomprime el ZIP y abre la carpeta raíz en Codex. Trabaja siempre sobre la mi
 Usa una copia privada por cliente o ámbito autorizado. No subas el registro a un repositorio público. El registro no es una base de datos compartida: esta versión es para un editor a la vez. La reproducibilidad depende de mantener la carpeta y dar a la plataforma acceso de lectura y escritura. Si no puede escribir, el asistente devuelve un borrador sin afirmar que lo guardó.
 
 Estructura y enlaces verificados. Prueba conversacional en Codex de Windows pendiente.
+
+## Licencia y responsabilidad
+
+[CC BY-NC 4.0 y aviso sin garantías](LICENSE.md). El material se entrega tal cual, sujeto a los límites previstos por la ley.
